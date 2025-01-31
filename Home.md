@@ -1,6 +1,6 @@
-Welcome to the threadline wiki!
+### Welcome to the threadline wiki!
 
-Go wherever do you want to go...
+Let me take you wherever do you want to go...
 1. [Getting started](https://github.com/shleen/threadline/wiki/Getting-Started)
 2. [Model and Engine](https://github.com/shleen/threadline/wiki/Model-and-Engine)
 3. [APIs and Controller](https://github.com/shleen/threadline/wiki/APIs-and-Controller)
