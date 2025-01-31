@@ -2,7 +2,8 @@
 `TODO: Add screenshot of story map`
 
 # Engine architecture
-```TODO:
+```
+TODO:
 - List all components of your engine architectures and how they tie together.
 - Draw a block diagram showing your data and control flows in the engine.
 - For each block, describe how the functionalities will be implemented.
