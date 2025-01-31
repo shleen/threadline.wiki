@@ -1,4 +1,7 @@
-```describe how your front-end would communicate with your engine: list and describe your APIs. This is only your initial design, you can change the APIs later, but you should start thinking about and designing how your front end will communicate with your engine. Your engine can be hosted on a back-end server or live on the front end, as part of or alongside your app. If you're using existing OS subsystem(s) or 3rd-party SDK(s) to implement your engine, describe how you will interact with these.```
+## Overview
+We will have a Django backend hosted on either AWS or GCP, and the frontend will communicate with the backend via a REST API, as documented below. Note that this is not set in stone yet and may change as development progresses.
+
+<br /> 
 
 ### POST `/garment/create`
 Create clothing item
@@ -17,9 +20,29 @@ response:
 
 <br /> 
 
-### GET `/outfit/recommendation`
+### GET `/outfit/get`
 Get an outfit recommendation based on items in the user's closet
 - items: { image, tags: { key value pairs } }[]
 
+<br /> 
+
 ### GET `/utilization/get`
+Returns a list of statistics relating to wardrobe utilization. This may include things like most worn items or least worn items. This will be decided later. Check back!
+
+<br /> 
+
+### GET `/community/get`
+Returns a list of community outfit posts
+
+response:
+- posts: { image, user, posted_on }[]
+
+<br /> 
+
+### POST `/community/post`
+Posts an outfit picture to the community feed
+
+parameters:
+- image
+
 
