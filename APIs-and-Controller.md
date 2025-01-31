@@ -21,5 +21,5 @@ response:
 Get an outfit recommendation based on items in the user's closet
 - items: { image, tags: { key value pairs } }[]
 
-###
+### GET `/utilization/get`
 
