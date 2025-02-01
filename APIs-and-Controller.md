@@ -6,7 +6,7 @@ Our django backend (hosted on either AWS or GCP) exposes the following endpoints
 | GET    | `/closet/get`       | Fetch all clothing items in the user's closet      | | <pre>items: {<br>  image: string,<br>  tags: { [key: string]: string }<br>}[]<br></pre> |
 | GET    | `/outfit/get`       | Generate an outfit recommendation from closet items| | <pre>items: {<br>  image: string,<br>  tags: { [key: string]: string }<br>}[]<br></pre> |
 | GET    | `/utilization/get`  | Retrieve wardrobe utilization statistics           | | <pre>statistics: {<br>  label: string,<br>  value: string<br>}[]</pre> |
-| GET    | `/community/get`    | List community outfit posts                        | | <pre>posts: {<br>    image: string,<br>    user: string,<br>    posted_on: date<br>  }[]<br></pre> |
+| GET    | `/community/get`    | List community outfit posts                        | | <pre>posts: {<br>  image: string,<br>  user: string,<br>  posted_on: date<br>}[]<br></pre> |
 | POST   | `/community/post`   | Post an outfit picture to the community feed       | <pre>image: File</pre> | |
 
 
