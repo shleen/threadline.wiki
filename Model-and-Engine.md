@@ -1,5 +1,6 @@
 # Story map
-`TODO: Add screenshot of story map`
+![Story Map](https://github.com/user-attachments/assets/8e8bb2d1-24d7-425c-8d26-e8e834f3e5ab)
+
 
 # Engine architecture
 ```
