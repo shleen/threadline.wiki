@@ -1,8 +1,11 @@
 # Story map
-![Story Map](https://github.com/user-attachments/assets/287ca99a-3776-4075-bcef-f09f3d1fd5a6)
+<img width="1603" alt="story map" src="https://github.com/user-attachments/assets/5482f389-dc66-4f7b-8e1a-d5e5c5b2bb3d" />
+
 
 
 # Engine architecture
+<img width="1352" alt="Screenshot 2025-02-03 at 1 01 40 PM" src="https://github.com/user-attachments/assets/1bb9ea1f-3a1e-43e8-a03d-6069c9f031a0" />
+
 ```
 TODO:
 - List all components of your engine architectures and how they tie together.
