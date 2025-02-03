@@ -28,38 +28,69 @@ TODO:
 
 - Background removal: VNGenerateObjectnessBasedSaliencyRequest for isolating clothing
 - Image Processing/Feature Analysis:
-* Core Image filters for color analysis
-* CIDetector for edge detection and shape analysis
+  * Core Image filters for color analysis
+  * CIDetector for edge detection and shape analysis
 
 ## Core Engine:
 ### Analytics:
 This module provides wardrobe statistics and style analysis to help users understand their clothing usage patterns.
 
 - Wardrobe Statistics:
-* pandas for data processing
-* numpy for numerical computations
+  * pandas for data processing
+  * numpy for numerical computations
 
 - Style Analysis:
-* scikit-learn for pattern recognition
-* OpenCV for image feature extraction
+  * scikit-learn for pattern recognition
+  * OpenCV for image feature extraction
 
 ### Recommendations:
 This module generates outfits suggestions based on user filtering and a ranking algorithm.
 
 - Preference/Utility Filtering:
-* pandas for data filtering
-* scikit-learn for user preference modeling
+  * pandas for data filtering and setting 'rules' (e.g exclude summer wear in winter)
+  * scikit-learn for user preference modeling
+  * uses OpenWeatherMap API for utility filtering
 
 - Ranking Algorithm:
-* numpy for matrix operations
-* Custom scoring algorithms
+  * numpy for matrix operations
+  * Custom scoring algorithms
 
 Item Matching:
-* networkx for outfit graph generation
-* Custom color harmony algorithms
+  * networkx for outfit graph generation
+  * Custom color harmony algorithms
 
 ### Outfit Generator:
-* Displays matched items based on item matching and ranking algorithm
+  * Displays matched items based on item matching and ranking algorithm
+
+### Social Features:
+
+- Post Management: FastAPI endpoints + PostgreSQL
+- Following System: Graph database patterns in PostgreSQL
+- User Interactions: CRUD operations with FastAPI
+
+### REST API Layer:
+This module serves as the interface between the frontend and the backend. Allows communication through HTTP requests, handling operations like retrieving wardrobe data, style preferences and generated outfits.
+
+- Use FastAPI to build REST endpoints
+
+## Cloud Server (AWS):
+
+### Database (PostgreSQL):
+- Users table: profile data
+- Clothing table: item metadata
+- Outfits table: outfit compositions
+- Social tables: posts, follows, likes
+
+### File Storage (S3):
+- Image storage with directories
+
+## External APIs:
+- OpenWeatherMap to be used in utility filtering
+
+
+
+
+
 
 
 
