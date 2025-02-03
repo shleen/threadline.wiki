@@ -1,6 +1,7 @@
 # Story map
 ![Story Map](https://github.com/user-attachments/assets/8e8bb2d1-24d7-425c-8d26-e8e834f3e5ab)
 
+<img width="1169" alt="Screenshot 2025-02-03 at 12 41 11 PM" src="https://github.com/user-attachments/assets/287ca99a-3776-4075-bcef-f09f3d1fd5a6" />
 
 # Engine architecture
 ```
