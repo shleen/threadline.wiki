@@ -14,9 +14,32 @@ TODO:
 - If your app doesn't have its own engine, describe how you will use the platform- or 3rd-party SDKs to build your app.
 - You can use your engine architecture slides from this assignment, but they must be accompanied by descriptive explanation.
 ```
-
-##UI
+## Frontend:
+### UI
 - Swift UI Views for CRUD operations on clothing items
 - Analytics View: SwiftUI Charts library for data visualization
 - Recommendations: Custom collection/grid views for outfit displays
 - Community View: Social feed using UICollectionView with custom cells
+
+### Network Layer:
+- URLSession for REST API calls
+
+## Apple Vision Framework:
+
+- Background removal: VNGenerateObjectnessBasedSaliencyRequest for isolating clothing
+- Image Processing/Feature Analysis:
+> Core Image filters for color analysis
+> CIDetector for edge detection and shape analysis
+
+##Core Engine:
+###Analytics:
+
+- Wardrobe Statistics:
+> pandas for data processing
+> numpy for numerical computations
+
+- Style Analysis:
+> scikit-learn for pattern recognition
+> opencv for image feature extraction
+
+
