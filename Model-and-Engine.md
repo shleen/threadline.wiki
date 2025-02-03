@@ -16,18 +16,24 @@ TODO:
 ```
 ## Frontend
 ### UI:
+This module handles all user interactions and visual display, providing intuitive interfaces for wardrobe management, analytics, recommendations, and social features.
+
 - Swift UI Views for CRUD operations on clothing items
 - Analytics View: SwiftUI Charts library for data visualization
 - Recommendations: Custom collection/grid views for outfit displays
 - Community View: Social feed using UICollectionView with custom cells
 
 ### Network Layer:
+This module manages all front and backend communication, handling API requests and file uploads.
+
 - URLSession for REST API calls
 
 ## Apple Vision Framework
+This module processes images locally on the device, preparing them for upload by removing backgrounds and extracting key features.
 
 - Background removal: 
   * VNGenerateObjectnessBasedSaliencyRequest for isolating clothing
+
 - Image Processing/Feature Analysis:
   * Core Image filters for color analysis
   * CIDetector for edge detection and shape analysis
@@ -45,7 +51,7 @@ This module provides wardrobe statistics and style analysis to help users unders
   * OpenCV for image feature extraction
 
 ### Recommendations:
-This module generates outfits suggestions based on user filtering and a ranking algorithm.
+This module generates outfit suggestions based on user filtering and a ranking algorithm.
 
 - Preference/Utility Filtering:
   * pandas for data filtering and setting 'rules' (e.g exclude summer wear in winter)
@@ -56,14 +62,16 @@ This module generates outfits suggestions based on user filtering and a ranking 
   * numpy for matrix operations
   * Custom scoring algorithms
 
-Item Matching:
+- Item Matching:
   * networkx for outfit graph generation
   * Custom color harmony algorithms
 
 ### Outfit Generator:
-  * Displays matched items based on item matching and ranking algorithm
+This module combines the ranking results and item matching to create complete outfit suggestions that match user preferences and current conditions.
+  * Displays matched items
 
 ### Social Features:
+This module enables users to share outfits, follow others, and interact with the community through likes and comments.
 
 - Post Management: FastAPI endpoints + PostgreSQL
 - Following System: Graph database patterns in PostgreSQL
@@ -77,15 +85,19 @@ This module serves as the interface between the frontend and the backend. Allows
 ## Cloud Server (AWS)
 
 ### Database (PostgreSQL):
+This module stores all structured data for the application and manages user data, clothing metadata, outfit combinations, and social interactions.
+
 - Users table: profile data
 - Clothing table: item metadata
 - Outfits table: outfit compositions
 - Social tables: posts, follows, likes
 
 ### File Storage (S3):
+This module handles storing and retrieving all clothing images and related media files.
 - Image storage with directories
 
 ## External APIs
+This service provides real-time weather data used to filter and recommend appropriate outfits based on current conditions.
 - OpenWeatherMap to be used in utility filtering
 
 
