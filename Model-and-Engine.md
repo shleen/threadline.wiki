@@ -28,18 +28,38 @@ TODO:
 
 - Background removal: VNGenerateObjectnessBasedSaliencyRequest for isolating clothing
 - Image Processing/Feature Analysis:
-> Core Image filters for color analysis
-> CIDetector for edge detection and shape analysis
+* Core Image filters for color analysis
+* CIDetector for edge detection and shape analysis
 
 ##Core Engine:
 ###Analytics:
+This module provides wardrobe statistics and style analysis to help users understand their clothing usage patterns.
 
 - Wardrobe Statistics:
-> pandas for data processing
-> numpy for numerical computations
+* pandas for data processing
+* numpy for numerical computations
 
 - Style Analysis:
-> scikit-learn for pattern recognition
-> opencv for image feature extraction
+* scikit-learn for pattern recognition
+* OpenCV for image feature extraction
+
+###Recommendations:
+This module generates outfits suggestions based on user filtering and a ranking algorithm.
+
+- Preference/Utility Filtering:
+* pandas for data filtering
+* scikit-learn for user preference modeling
+
+- Ranking Algorithm:
+* numpy for matrix operations
+* Custom scoring algorithms
+
+Item Matching:
+* networkx for outfit graph generation
+* Custom color harmony algorithms
+
+Outfit Generator:
+* Displays matched items based on item matching and ranking algorithm
+
 
 
