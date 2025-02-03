@@ -12,6 +12,6 @@
 
 **Ryan Amirthan Stephen** ryanstep@umich.edu
 
-**Stephen Noah Barstys** sbarstys@umich.edu
+**Stephen Barstys** sbarstys@umich.edu
 
 **Sheline Sim** sheline@umich.edu
