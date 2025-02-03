@@ -14,8 +14,8 @@ TODO:
 - If your app doesn't have its own engine, describe how you will use the platform- or 3rd-party SDKs to build your app.
 - You can use your engine architecture slides from this assignment, but they must be accompanied by descriptive explanation.
 ```
-## Frontend:
-### UI
+## Frontend
+### UI:
 - Swift UI Views for CRUD operations on clothing items
 - Analytics View: SwiftUI Charts library for data visualization
 - Recommendations: Custom collection/grid views for outfit displays
@@ -24,14 +24,15 @@ TODO:
 ### Network Layer:
 - URLSession for REST API calls
 
-## Apple Vision Framework:
+## Apple Vision Framework
 
-- Background removal: VNGenerateObjectnessBasedSaliencyRequest for isolating clothing
+- Background removal: 
+  * VNGenerateObjectnessBasedSaliencyRequest for isolating clothing
 - Image Processing/Feature Analysis:
   * Core Image filters for color analysis
   * CIDetector for edge detection and shape analysis
 
-## Core Engine:
+## Core Engine
 ### Analytics:
 This module provides wardrobe statistics and style analysis to help users understand their clothing usage patterns.
 
@@ -73,7 +74,7 @@ This module serves as the interface between the frontend and the backend. Allows
 
 - Use FastAPI to build REST endpoints
 
-## Cloud Server (AWS):
+## Cloud Server (AWS)
 
 ### Database (PostgreSQL):
 - Users table: profile data
@@ -84,7 +85,7 @@ This module serves as the interface between the frontend and the backend. Allows
 ### File Storage (S3):
 - Image storage with directories
 
-## External APIs:
+## External APIs
 - OpenWeatherMap to be used in utility filtering
 
 
