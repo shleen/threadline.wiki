@@ -6,14 +6,6 @@
 # Engine architecture
 <img width="1352" alt="Screenshot 2025-02-03 at 1 01 40 PM" src="https://github.com/user-attachments/assets/1bb9ea1f-3a1e-43e8-a03d-6069c9f031a0" />
 
-```
-TODO:
-- List all components of your engine architectures and how they tie together.
-- Draw a block diagram showing your data and control flows in the engine.
-- For each block, describe how the functionalities will be implemented.
-- If your app doesn't have its own engine, describe how you will use the platform- or 3rd-party SDKs to build your app.
-- You can use your engine architecture slides from this assignment, but they must be accompanied by descriptive explanation.
-```
 ## Frontend
 ### UI:
 This module handles all user interactions and visual display, providing intuitive interfaces for wardrobe management, analytics, recommendations, and social features.
