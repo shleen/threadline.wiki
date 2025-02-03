@@ -31,8 +31,8 @@ TODO:
 * Core Image filters for color analysis
 * CIDetector for edge detection and shape analysis
 
-##Core Engine:
-###Analytics:
+## Core Engine:
+### Analytics:
 This module provides wardrobe statistics and style analysis to help users understand their clothing usage patterns.
 
 - Wardrobe Statistics:
@@ -43,7 +43,7 @@ This module provides wardrobe statistics and style analysis to help users unders
 * scikit-learn for pattern recognition
 * OpenCV for image feature extraction
 
-###Recommendations:
+### Recommendations:
 This module generates outfits suggestions based on user filtering and a ranking algorithm.
 
 - Preference/Utility Filtering:
@@ -58,7 +58,7 @@ Item Matching:
 * networkx for outfit graph generation
 * Custom color harmony algorithms
 
-Outfit Generator:
+### Outfit Generator:
 * Displays matched items based on item matching and ranking algorithm
 
 
