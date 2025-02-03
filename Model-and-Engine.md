@@ -14,3 +14,9 @@ TODO:
 - If your app doesn't have its own engine, describe how you will use the platform- or 3rd-party SDKs to build your app.
 - You can use your engine architecture slides from this assignment, but they must be accompanied by descriptive explanation.
 ```
+
+##UI
+- Swift UI Views for CRUD operations on clothing items
+- Analytics View: SwiftUI Charts library for data visualization
+- Recommendations: Custom collection/grid views for outfit displays
+- Community View: Social feed using UICollectionView with custom cells
