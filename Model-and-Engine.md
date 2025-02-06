@@ -1,5 +1,5 @@
 # Story map
-<img width="1603" alt="story map" src="https://github.com/user-attachments/assets/5482f389-dc66-4f7b-8e1a-d5e5c5b2bb3d" />
+<img width="1603" alt="Screenshot 2025-02-06 at 10 37 07 AM" src="https://github.com/user-attachments/assets/d7be6120-3b8d-4a7c-bf8a-b3089c8b19e7" />
 
 
 
