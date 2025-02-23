@@ -20,7 +20,8 @@ For all three of the following sections, you'll need a copy of the repo. Clone i
    source venv/bin/activate
    ``` 
 3. Install Django if you do not have it installed `python -m pip install Django`
-4. Run the server `python manage.py runserver`
+4. Install requirements `pip install -r requirements.txt`
+5. Run the server `python manage.py runserver`
 
 ## PostgreSQL Database
 1. `cd` into the backend directory `cd threadline/backend`
