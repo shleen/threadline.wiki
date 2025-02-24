@@ -23,6 +23,9 @@ For all three of the following sections, you'll need a copy of the repo. Clone i
 4. Install requirements `pip install -r requirements.txt`
 5. Run the server `python manage.py runserver`
 
+Tips!
+1. Once you're running the backend, you can test the endpoints using [HTTPie](https://httpie.io/cli) or Postman, or cURL. For example, you can send a POST request to `/clothing/create` using HTTPie with `http -f POST http://127.0.0.1:8000/clothing/create username=sheline type=shirt fit=loose occasion=casual winter=0 image@~/Desktop/shirt.png`
+
 ## Cloudflare R2 (File storage)
 1. [Sign up](https://dash.cloudflare.com/sign-up/r2) for a Cloudflare account 
 2. Create an API Token for R2 [here](https://dash.cloudflare.com/profile/api-tokens) 
