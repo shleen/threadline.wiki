@@ -23,6 +23,13 @@ For all three of the following sections, you'll need a copy of the repo. Clone i
 4. Install requirements `pip install -r requirements.txt`
 5. Run the server `python manage.py runserver`
 
+## Cloudflare R2 (File storage)
+1. [Sign up](https://dash.cloudflare.com/sign-up/r2) for a Cloudflare account 
+2. Create an API Token for R2 [here](https://dash.cloudflare.com/profile/api-tokens) 
+3. Take note of the ACCESS_KEY_ID and the SECRET_ACCESS_KEY
+4. Paste these two values into `threadline/backend/blank.env`
+5. Rename `blank.env` to `.env`. Gitignore should already take care of this, but remember to not commit this file to Github.
+
 ## PostgreSQL Database
 1. `cd` into the backend directory `cd threadline/backend`
 2. Install PostgreSQL if you do not have it installed. Recommended to use the interactive installer from [this page](https://www.postgresql.org/download/macosx/)
