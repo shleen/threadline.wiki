@@ -19,9 +19,8 @@ For all three of the following sections, you'll need a copy of the repo. Clone i
    # for bash and zsh, see https://docs.python.org/3/library/venv.html#how-venvs-work for other shells
    source venv/bin/activate
    ``` 
-3. Install Django if you do not have it installed `python -m pip install Django`
-4. Install requirements `pip install -r requirements.txt`
-5. Run the server `python manage.py runserver`
+3. Install requirements `pip install -r requirements.txt`
+4. Run the server `python manage.py runserver`
 
 Tips!
 1. Once you're running the backend, you can test the endpoints using [HTTPie](https://httpie.io/cli) or Postman, or cURL. For example, you can send a POST request to `/clothing/create` using HTTPie with `http -f POST http://127.0.0.1:8000/clothing/create username=sheline type=shirt fit=loose occasion=casual winter=0 image@~/Desktop/shirt.png`
