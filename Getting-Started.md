@@ -62,6 +62,7 @@ Tips!
    python manage.py makemigrations
    python manage.py migrate
    ``` 
+8. [Optional] Seed data! If you want to populate the db with dummy data that you can actually use, run `python manage.py seed_data`
 
 
 # 3rd-party tools, libraries, SDKs, and APIs used
