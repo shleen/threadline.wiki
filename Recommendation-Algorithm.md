@@ -12,7 +12,9 @@ The ranking stage also considers how recently a user has worn a garment and dedu
 Finally, after applying the time deductions, we add to the score a small randomization constant whose value is randomly generated between 0 and 0.05. The intent of this constant is two-fold: On app onset, the user may have loaded their wardrobe with clothes but has not worn anything yet. Therefore, the algorithm is unable to learn anything about the user's style preferences so it can do no better than a random shuffle for ranking which is what this constant accomplishes since the other components of the score will be 0. Secondly, if a subset of a type of garment have the same score, the randomization can sometimes shift which items are included in the "top five" such that on separate invocations of the recommend algorithm, it is possible that there are some different clothes recommended that still follow the user's style preference.
 
 The following is a mathematical definition of how the score is computed in the ranking stage:
-R = i=0Nkiri--+ 
+
+
+
 
 
 ## Item Matching Stage (Outfit Formation)
