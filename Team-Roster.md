@@ -1,10 +1,10 @@
 # Who is threadline?
 
-| Month    | Savings |
-| -------- | ------- |
-| January  | $250    |
-| February | $80     |
-| March    | $420    |
+| Month    | Savings | Stengths |
+| -------- | ------- |-----------
+| January  | $250    |          |
+| February | $80     |          |
+| March    | $420    |          |
 
 **Andrew Yang** andyky@umich.edu
 
