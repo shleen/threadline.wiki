@@ -12,6 +12,6 @@
 
 **Ryan Amirthan Stephen** ryanstep@umich.edu
 
-**Stephen Barstys** sbarstys@umich.edu
+**Stephen Barstys** sbarstys@umich.edu | Backend, Recommendation Algorithm, SQL, Python
 
 **Sheline Sim** sheline@umich.edu
