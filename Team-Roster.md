@@ -2,11 +2,11 @@
 
 | Name | Email | Strengths |
 | -------- | ------- |-----------
-| January  | andyky@umich.edu   |          |
+| **Andrew Yang**| andyky@umich.edu   |          |
 | February | $80     |          |
 | March    | $420    |          |
 
-**Andrew Yang** 
+ 
 
 **Andrew James Wilks-Millard** awilkmil@umich.edu
 
