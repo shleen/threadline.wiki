@@ -6,3 +6,4 @@ Let me take you wherever do you want to go...
 3. [APIs and Controller](https://github.com/shleen/threadline/wiki/APIs-and-Controller)
 4. [View UI/UX](https://github.com/shleen/threadline/wiki/View-UI-UX)
 5. [Team Roster](https://github.com/shleen/threadline/wiki/Team-Roster)
+5. [Recommendation Algorithm](https://github.com/shleen/threadline/wiki/Recommendation-Algorithm)
