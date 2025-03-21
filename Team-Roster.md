@@ -1,12 +1,12 @@
 # Who is threadline?
 
-| Month    | Savings | Stengths |
+| Name | Email | Strengths |
 | -------- | ------- |-----------
-| January  | $250    |          |
+| January  | andyky@umich.edu   |          |
 | February | $80     |          |
 | March    | $420    |          |
 
-**Andrew Yang** andyky@umich.edu
+**Andrew Yang** 
 
 **Andrew James Wilks-Millard** awilkmil@umich.edu
 
