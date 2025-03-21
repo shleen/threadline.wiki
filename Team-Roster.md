@@ -5,19 +5,8 @@
 | **Andrew Yang**| andyky@umich.edu   |          |
 | **Andrew James Wilks-Millard**  | awilkmil@umich.edu |          |
 | **Berachiah Aloiye Ajala**    |  beraaj@umich.edu   |          |
-
- 
-
-
-
-
-
-**Haoying Cao** chgokjin@umich.edu
-
-**James Choi** jamchoi@umich.edu
-
-**Ryan Amirthan Stephen** ryanstep@umich.edu
-
-**Stephen Barstys** sbarstys@umich.edu | Backend, Recommendation Algorithm, SQL, Python
-
-**Sheline Sim** sheline@umich.edu
+| **Haoying Cao**    |  chgokjin@umich.edu  |          |
+| **James Choi**     |  jamchoi@umich.edu  |          |
+| **Ryan Amirthan Stephen** *    |  ryanstep@umich.edu   |          |
+| **Stephen Barstys**    |  sbarstys@umich.edu    | Backend, Recommendation Algorithm, SQL, Python         |
+| **Sheline Sim**    |   sheline@umich.edu   |          |
