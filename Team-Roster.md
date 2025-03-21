@@ -1,5 +1,7 @@
 # Who is threadline?
 
+| Name | Email | Strengths
+--------------------------
 **Andrew Yang** andyky@umich.edu
 
 **Andrew James Wilks-Millard** awilkmil@umich.edu
