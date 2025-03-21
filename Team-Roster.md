@@ -3,14 +3,14 @@
 | Name | Email | Strengths |
 | -------- | ------- |-----------
 | **Andrew Yang**| andyky@umich.edu   |          |
-| February | $80     |          |
-| March    | $420    |          |
+| **Andrew James Wilks-Millard**  | awilkmil@umich.edu |          |
+| **Berachiah Aloiye Ajala**    |  beraaj@umich.edu   |          |
 
  
 
-**Andrew James Wilks-Millard** awilkmil@umich.edu
 
-**Berachiah Aloiye Ajala** beraaj@umich.edu
+
+
 
 **Haoying Cao** chgokjin@umich.edu
 
