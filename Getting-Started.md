@@ -27,10 +27,18 @@ Tips!
 
 ## Cloudflare R2 (File storage)
 1. [Sign up](https://dash.cloudflare.com/sign-up/r2) for a Cloudflare account 
-2. Create an API Token for R2 [here](https://dash.cloudflare.com/profile/api-tokens) 
-3. Take note of the ACCESS_KEY_ID and the SECRET_ACCESS_KEY
-4. Paste these two values into `threadline/backend/blank.env`
-5. Rename `blank.env` to `.env`. Gitignore should already take care of this, but remember to not commit this file to Github.
+2. Navigate to the R2 dashboard, and create a bucket called `threadline-clothing`.
+3. From the 'Overview' page, click on this API button 
+
+    <img width="313" alt="image" src="https://github.com/user-attachments/assets/166c4ea5-98b2-4476-810b-b3af9abacc96" />
+
+
+4. Click 'Manage API tokens' and create an API Token with 'Object Read & Write' permission.
+5. Take note of the ACCESS_KEY_ID and the SECRET_ACCESS_KEY
+6. Paste these two values into `threadline/backend/blank.env`
+7. Rename `blank.env` to `.env`. Gitignore should already take care of this, but remember to not commit this file to Github.
+8. Navigate back to your R2 bucket. Navigate to the Settings page, and copy the value in `S3 API`.
+9. In `threadline/backend/apps/core/images.py`, replace the `endpoint_url` parameter with the value you copied below. Remove everything after the `/` in the URL. 
 
 ## PostgreSQL Database
 1. `cd` into the backend directory `cd threadline/backend`
