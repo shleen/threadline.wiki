@@ -7,6 +7,6 @@
 | **Berachiah Aloiye Ajala**    |  beraaj@umich.edu   |          |
 | **Haoying Cao**    |  chgokjin@umich.edu  |          |
 | **James Choi**     |  jamchoi@umich.edu  |          |
-| **Ryan Amirthan Stephen**    |  ryanstep@umich.edu   |          |
+| **Ryan Amirthan Stephen**    |  ryanstep@umich.edu   |  Fullstack Development        |
 | **Stephen Barstys**    |  sbarstys@umich.edu    | Backend, Recommendation Algorithm, SQL, Python         |
 | **Sheline Sim**    |   sheline@umich.edu   |          |
