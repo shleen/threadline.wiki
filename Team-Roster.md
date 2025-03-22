@@ -2,7 +2,7 @@
 
 | Name | Email | Strengths |
 | -------- | ------- |-----------
-| **Andrew Yang**| andyky@umich.edu   |          |
+| **Andrew Yang**| andyky@umich.edu   | Frontend, UI/UX         |
 | **Andrew James Wilks-Millard**  | awilkmil@umich.edu |          |
 | **Berachiah Aloiye Ajala**    |  beraaj@umich.edu   |          |
 | **Haoying Cao**    |  chgokjin@umich.edu  |          |
