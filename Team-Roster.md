@@ -5,7 +5,7 @@
 | **Andrew Yang**| andyky@umich.edu   | Frontend, UI/UX         |
 | **Andrew James Wilks-Millard**  | awilkmil@umich.edu |          |
 | **Berachiah Aloiye Ajala**    |  beraaj@umich.edu   |          |
-| **Haoying Cao**    |  chgokjin@umich.edu  |          |
+| **Haoying Cao**    |  chgokjin@umich.edu  | Backend, Cloud Storage, Server Admin |
 | **James Choi**     |  jamchoi@umich.edu  |          |
 | **Ryan Amirthan Stephen**    |  ryanstep@umich.edu   |  Fullstack Development        |
 | **Stephen Barstys**    |  sbarstys@umich.edu    | Backend, Recommendation Algorithm, SQL, Python         |
