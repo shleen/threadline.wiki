@@ -12,4 +12,10 @@
 
 
 ## Recommendation View
-When the recommendation produces a set of outfits for the user, 
+![recommend-view](https://github.com/user-attachments/assets/29af4342-18e7-4698-a267-d5ca574e205a)
+
+
+
+When the recommendation produces a set of outfits for the user, it will display images of those garments in each outfit. The user has the option to either accept a given outfit to wear or continuously generate new recommended outfits and view them. In addition, the user can choose to customize a recommendation to their own style preferences as seen above by replacing a garment or adding a new layer. 
+
+The recommendation view has been refined due to usability testing results. For 5 tasks that involved this UI flow, only 2 tasks had a non-zero percent success rate and of those successfully completed, their success rates were 37.5% and 50%. This indicated to us that the recommendation flow prevent the app from delivering value. Namely, users struggled to generate a new recommended outfit when one was already presented so we added a shuffle icon with arrows to navigate between outfits. Additionally users struggled to customize a recommended outfit by either adding a new layer or replacing an item. To improve this aspect, a pencil icon button was added to encompass the customization functionality leading to a cleaner and more intuitive design. This also removed several large buttons in the view by which users were confused.
