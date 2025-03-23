@@ -12,7 +12,9 @@
 
 
 ## Recommendation View
-![recommend-view](https://github.com/user-attachments/assets/29af4342-18e7-4698-a267-d5ca574e205a)
+![recommendation-view](https://github.com/user-attachments/assets/d424d561-cd13-42cb-8a3e-83398d939413)
+
+![recommendation-view2](https://github.com/user-attachments/assets/c0e18e74-61f0-406b-9244-f63d2d984162)
 
 
 
