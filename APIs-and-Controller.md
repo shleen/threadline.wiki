@@ -10,5 +10,5 @@ Our django backend (hosted on either AWS or GCP) exposes the following endpoints
 | POST   | `/community/post`   | Post an outfit picture to the community feed       | <pre>username: string,<br>image: File</pre> | |
 | POST   | `/outfit/post`         | Log a user's daily outfit | <pre>item_ids: string[]</pre> | |
 | GET    | `/outfits/get`         | Fetch all previous outfits that a user has worn. Sorted in reverse chronological order. | <pre>username: string</pre> | <pre>outfits: string[][]</pre>   |
-
+| POST    | `/background/remove`         | Given an image of a clothing item uploaded by the user, return the same image with its background removed | <pre>username: string</pre> | <pre>image: image file</pre>   |
 
