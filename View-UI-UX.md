@@ -8,15 +8,15 @@
 ## Home Screen
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/b4ace17f-bff3-40e9-847e-aebeba59b061" />
 
-- All core features are 1 click away from the home screen.
+- All core features are 1 click away from the home screen. e.g. Creating clothing, logging an outfit, getting an outfit recommendation, viewing wardrobe analytics.
 - Features that are "novel" are labelled with a title and in some cases a description to help the user understand the available features and how to get there.
     - We chose to add more labels and descriptions after seeing that our usability test participants were prone to feeling lost while using the app. We heard this in verbal feedback, and also in observing that 5 of 9 test subjects took at least twice the expected number of clicks for at least two separate tasks. 
 
 ## Upload and Tag Item Flow
 <img width="1531" alt="image" src="https://github.com/user-attachments/assets/3b953569-fd1e-4b66-bfae-a134f74c228f" />
 
-- Automatically removes image background
-- Combination of pre-determined and customizable tags for each piece of clothing
+- Users can upload clothing items easily by taking a photo or choosing one from their gallery. The app automatically removes the image background.
+- Users can make use of a combination of pre-determined and customizable tags for each piece of clothing
     - Pre-determined tags like "fit" and "subtype" are used for outfit recommendation
     - Customizable tags can be used by the user for organization
 
@@ -50,6 +50,7 @@ The recommendation view has been refined due to usability testing results. For 5
 
 - User can see entire wardrobe in one place
 - Tap an item to see more info
+- They can also filter their items by their tags to quickly zoom in on specific categories. For example, viewing all "PANTS", or viewing all clothing items that are tagged with a "FORMAL" occasion.
 
 ## Wardrobe analytics and decluttering help
 <img width="1531" alt="image" src="https://github.com/user-attachments/assets/f6496a3a-56e8-43fc-abc6-6548a6824968" />
