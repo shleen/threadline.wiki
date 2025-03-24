@@ -10,6 +10,7 @@
 
 - All core features are 1 click away from the home screen.
 - Features that are "novel" are labelled with a title and in some cases a description to help the user understand the available features and how to get there.
+    - We chose to add more labels and descriptions after seeing that our usability test participants were prone to feeling lost while using the app. We heard this in verbal feedback, and also in observing that 5 of 9 test subjects took at least twice the expected number of clicks for at least two separate tasks. 
 
 ## Upload and Tag Item Flow
 <img width="1531" alt="image" src="https://github.com/user-attachments/assets/3b953569-fd1e-4b66-bfae-a134f74c228f" />
