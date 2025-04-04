@@ -11,6 +11,6 @@ Our django backend (hosted on either AWS or GCP) exposes the following endpoints
 | POST   | `/outfit/post`         | Log a user's daily outfit | <pre>username: string,<br>item_ids: string[]</pre> | |
 | GET    | `/outfits/get`         | Fetch all previous outfits that a user has worn. Sorted in reverse chronological order. | <pre>username: string</pre> | <pre>outfits: string[][]</pre>   |
 | POST    | `/background/remove` (To be Deprecated!!!)        | Given an image of a clothing item uploaded by the user, return the same image with its background removed | <pre>username: string, image: image file</pre> | <pre>image file</pre>   |
-| POST    | `/image/process`        | Given an image of a clothing item uploaded by the user, return the same image with its background removed and the two most dominate color | <pre>username: string, image: image file</pre> | <pre>image file</pre>   |
+| POST    | `/image/process`        | Given an image of a clothing item uploaded by the user, return the same image with its background removed and the two most dominate color | <pre>username: string, image: image file</pre> | <pre>color: Array of (R,G,B) values<br>image_base64:string (image encoded with base64)</pre>   |
 
 
