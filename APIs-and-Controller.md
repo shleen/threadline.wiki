@@ -2,7 +2,7 @@ Our django backend (hosted on either AWS or GCP) exposes the following endpoints
 
 | Method | Endpoint            | Description                                        | Parameters                                             | Response                                               |
 |--------|---------------------|----------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
-| POST   | `/clothing/create`   | Create a clothing item                             | <pre>username: string,<br>type: string,<br>subtype?: string,<br>fit: string,<br>layerable?: boolean,<br>precip: string,<br>occasion: string,<br>winter: boolean,<br>image: File,<br/>tags: { [key: string]: string }<br></pre> | |
+| POST   | `/clothing/create`   | Create a clothing item                             | <pre>username: string,<br>type: string,<br>subtype?: string,<br>fit: string,<br>layerable?: boolean,<br>precip: string,<br>occasion: string,<br>winter: boolean,<br>image: File,<br/><br>red: int</br><br>red_secondary: int</br><br>green: int</br><br>green_secondary: int</br><br>blue: int</br><br>blue_secondary: int</br>tags: { [key: string]: string }<br></pre> | |
 | GET    | `/closet/get`       | Fetch all clothing items in the user's closet      | <pre>username: string</pre> | <pre>items: {<br>  id: int<br>  image: string,<br>  tags: { [key: string]: string }<br>}[]<br></pre> |
 | GET    | `/recommendation/get`       | Generate an outfit recommendation from closet items| <pre>username: string,<br>lat: number,<br>lon: number</pre> | <pre>items: {<br>  image: string,<br>  tags: { [key: string]: string }<br>}[]<br></pre> |
 | GET    | `/utilization/get`  | Retrieve wardrobe utilization statistics           | <pre>username: string</pre> | <pre>statistics: {<br>  label: string,<br>  value: string<br>}[]</pre> |
@@ -10,7 +10,6 @@ Our django backend (hosted on either AWS or GCP) exposes the following endpoints
 | POST   | `/community/post`   | Post an outfit picture to the community feed       | <pre>username: string,<br>image: File</pre> | |
 | POST   | `/outfit/post`         | Log a user's daily outfit | <pre>username: string,<br>item_ids: string[]</pre> | |
 | GET    | `/outfits/get`         | Fetch all previous outfits that a user has worn. Sorted in reverse chronological order. | <pre>username: string</pre> | <pre>outfits: string[][]</pre>   |
-| POST    | `/background/remove` (To be Deprecated!!!)        | Given an image of a clothing item uploaded by the user, return the same image with its background removed | <pre>username: string, image: image file</pre> | <pre>image file</pre>   |
 | POST    | `/image/process`        | Given an image of a clothing item uploaded by the user, return the same image with its background removed and the two most dominate color | <pre>username: string, image: image file</pre> | <pre>color: Array of (R,G,B) values<br>image_base64:string (image encoded with base64)</pre>   |
 
 
