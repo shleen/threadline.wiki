@@ -9,3 +9,6 @@
 | **Ryan Amirthan Stephen**    |  ryanstep@umich.edu   |  Full Stack Development        |
 | **Stephen Barstys**    |  sbarstys@umich.edu    | Full Stack Development |
 | **Sheline Sim**    |   sheline@umich.edu   | Full Stack Development, Infra |
+
+
+# Contributions
