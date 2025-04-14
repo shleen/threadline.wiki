@@ -7,5 +7,5 @@
 | **Haoying Cao**    |  chgokjin@umich.edu  | Backend, Cloud Storage, Server Admin |
 | **James Choi**     |  jamchoi@umich.edu  | Frontend, UI/UX         |
 | **Ryan Amirthan Stephen**    |  ryanstep@umich.edu   |  Fullstack Development        |
-| **Stephen Barstys**    |  sbarstys@umich.edu    | Backend, Recommendation Algorithm, SQL, Python         |
+| **Stephen Barstys**    |  sbarstys@umich.edu    | Full Stack Development, Recommendation Algorithm, SQL, Python         |
 | **Sheline Sim**    |   sheline@umich.edu   | Full Stack Development, Infra |
