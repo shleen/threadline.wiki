@@ -14,3 +14,8 @@
 # Contributions
 ## Andrew Yang
 ## Andrew James Wilks-Millard
+## Haoying Cao
+## James Choi
+## Ryan Amirthan Stephen
+## Stephen Barstys
+## Sheline Sim
