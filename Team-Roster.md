@@ -6,6 +6,6 @@
 | **Andrew James Wilks-Millard**  | awilkmil@umich.edu | Backend, REST |      |
 | **Haoying Cao**    |  chgokjin@umich.edu  | Backend, Cloud Storage, Server Admin |
 | **James Choi**     |  jamchoi@umich.edu  | Frontend, UI/UX         |
-| **Ryan Amirthan Stephen**    |  ryanstep@umich.edu   |  Fullstack Development        |
-| **Stephen Barstys**    |  sbarstys@umich.edu    | Full Stack Development, Recommendation Algorithm, SQL, Python         |
+| **Ryan Amirthan Stephen**    |  ryanstep@umich.edu   |  Full Stack Development        |
+| **Stephen Barstys**    |  sbarstys@umich.edu    | Full Stack Development |
 | **Sheline Sim**    |   sheline@umich.edu   | Full Stack Development, Infra |
