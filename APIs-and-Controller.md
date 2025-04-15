@@ -15,6 +15,40 @@
 ## `POST /image/process/`
 
 ## `GET /categories/get/`
+**Description**
+
+Returns all tags to be used by the frontend in order to avoid hardcoding. Fields include: 
+> * Clothing types
+> * Occasions
+> * Fits
+> * Precipitation
+> * Clothing
+> * Subtypes for each given clothing type
+> * Weather/seasons
+
+**Request Parameters**
+None. Tags are global across all users.
+
+** Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+
+**JSON Response**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `type` | List of strings | List of types of clothing supported that can be tagged |
+| `occasion` | List of strings | List of supported occasions that can be tagged |
+| `fit` | List of strings | List of supported fits that can be tagged |
+| `precip` | List of strings | List of supported precipitations that can be tagged |
+| `subtype' | List of JSON Objects | Data encapsulating subtypes which may be used for tagging |
+| `weather` | List of strings | List of supported seasons/weather conditions that may be used for tagging |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `type` | `string` | The type of clothing associated with the forthcoming subtypes |
+| `type` | List of strings | List of supported subtypes that belong to the above clothing type for tagging |
+
 
 ## `GET /declutter/get/`
 **Description**
@@ -40,6 +74,9 @@ Items are ordered in ascending order by the number of times they have been worn,
 | Key | Type | Description |
 | --- | ---- | ----------- |
 | `declutter` | List of JSON Objects | List of items recommended for the user to remove |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
 | `id` | `Integer` | Unique database id for garment |
 | `img_filename` | `string` | Name of image file associated with garment stored in Cloudflare R2 |
 | `recent` | Nullable date time string | Date of garment's most recent wear. Can be null if never worn |
