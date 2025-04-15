@@ -45,6 +45,38 @@ Items are ordered in ascending order by the number of times they have been worn,
 | `recent` | Nullable date time string | Date of garment's most recent wear. Can be null if never worn |
 | `wear_counts` | `Integer` | Non-negative integer counting the number of times a garment has been worn |
 
+**Example Response**
+```
+{
+  "declutter": [
+    {
+      "id": 5,
+      "img_filename": "alice_1743875212015.png",
+      "recent": null,
+      "wear_counts": 0
+    },
+    {
+      "id": 6,
+      "img_filename": "alice_1743875207716.png",
+      "recent": null,
+      "wear_counts": 0
+    },
+    {
+      "id": 7,
+      "img_filename": "alice_1743875208014.png",
+      "recent": null,
+      "wear_counts": 0
+    },
+    {
+      "id": 3,
+      "img_filename": "alice_1743875207169.png",
+      "recent": "2025-01-25T20:35:17.041Z",
+      "wear_counts": 2
+    }
+  ]
+}
+```
+
  
 
 
