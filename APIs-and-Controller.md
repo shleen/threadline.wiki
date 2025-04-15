@@ -28,7 +28,14 @@ Items are ordered in ascending order by the number of times they have been worn,
 **Request Parameters**
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
-| `username` | `string` | current user | 
+| `username` | `string` | current user attempting to declutter |
+
+**Response Codes **
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request | Username not provided |
+ 
 
 
 ## `POST /declutter/post/`
