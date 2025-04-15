@@ -8,10 +8,16 @@ Create clothing item with the tags in the back end database and upload picture o
 **Request Parameters**
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
-| `username` | `string` | current user attempting to upload clothing item|
-| `type` | `string` | clothing item type (`TOP`, `BOTTOM`, or shoes) | 
-
-subtype?: string,<br>fit: string,<br>layerable?: boolean,<br>precip: string,<br>occasion: string,<br>winter: boolean,<br>image: File,<br>red: int,<br>red_secondary: int,<br>green: int,<br>green_secondary: int,<br>blue: int,<br>blue_secondary: int, <br>tags: { [key: string]: string }<br></pre>
+| `username` | `string` | current user attempting to upload clothing item  |
+| `type` | `string` | clothing item type (For Example, top, bottom, or shoes?) | 
+| `subtype` | `string` | clothing item subtype (For example, T-Shirt, Shorts, or Sneakers?) |
+| `fit` | `string` | clothing item fit |
+| `layerable`| `boolean` | If the clothing item can be added into a layered outfit |
+| `precip` | `string` | Is the clothing suitable for rainy or snowy weather? | 
+| `occasion` | `string` | Occasion of clothing (For example, casual or formal?) | 
+| `winter` | `boolean` | Is this piece of clothing suitable for winter? | 
+| `image`  | File | PNG image file of the clothing item, should have its background removed via `/image/process` |
+<br>red: int,<br>red_secondary: int,<br>green: int,<br>green_secondary: int,<br>blue: int,<br>blue_secondary: int, <br>tags: { [key: string]: string }<br></pre>
 
 ## `GET /closet/get/`
 
