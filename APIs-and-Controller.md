@@ -128,7 +128,7 @@ Returns garment wearing statistics to the user. This includes the most reworn ga
 | Key | Type | Description |
 | --- | ---- | ----------- |
 | `TOTAL` | `float` | Total utilization percentage for the user's wardrobe |
-| `utilization' | List of JSON Objects | Encapsulates the type of clothing and its percent utilization |
+| `utilization` | List of JSON Objects | Encapsulates the type of clothing and its percent utilization |
 | `rewears` | List of JSON Objects | Garments that have been reworn the most |
 
 | Key | Type | Description |
