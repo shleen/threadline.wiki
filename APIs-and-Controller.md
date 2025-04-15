@@ -321,7 +321,7 @@ None
 ```
 
 **Source Code**
-[API Endpoint Controller](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/views.py#L349-L365)
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/views.py#L349-L365)
 
 ## `GET /feed/get/`
 
