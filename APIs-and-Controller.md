@@ -3,6 +3,9 @@
 ## `GET /closet/get/`
 
 ## `GET /recommendation/get/`
+**Request Parameters**
+**Response Codes**
+**Returns**
 
 ## `GET /outfits/get/`
 
