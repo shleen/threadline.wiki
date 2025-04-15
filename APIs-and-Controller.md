@@ -1,6 +1,17 @@
 
 ***
-## `GET /clothing/create/`
+## `POST /clothing/create/`
+**Description**
+
+Create clothing item with the tags in the back end database and upload picture of clothing to R2 bucket. This clothing item will then be available in the wardrobe view.
+
+**Request Parameters**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `username` | `string` | current user attempting to upload clothing item|
+| `type` | `string` | clothing item type (`TOP`, `BOTTOM`, or shoes) | 
+
+subtype?: string,<br>fit: string,<br>layerable?: boolean,<br>precip: string,<br>occasion: string,<br>winter: boolean,<br>image: File,<br>red: int,<br>red_secondary: int,<br>green: int,<br>green_secondary: int,<br>blue: int,<br>blue_secondary: int, <br>tags: { [key: string]: string }<br></pre>
 
 ## `GET /closet/get/`
 
