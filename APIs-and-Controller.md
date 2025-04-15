@@ -11,6 +11,97 @@
 ## `POST /outfit/post/`
 
 ## `GET /utilization/get/`
+**Description**
+Returns up to 15 outfits that the user has most recently worn. If the user is using the app daily, this will translate to what they wore in the past two weeks. However, if the user's usage is more sparse, we will still show them outfits regardless of wear times.
+
+**Request Parameters**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `username` | `string` | current user attempting to view outfits|
+
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | Username not provided |
+
+**JSON Response**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `outfits` | List of JSON Objects | Up to 15 most recently worn outfits |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `outfit_id` | `Integer` | Unique identifier of the outfit in the database |
+| `timestamp` | Datetime string | Date when the outfit was worn |
+| `clothes` | List of JSON objects | List of garments in the outfit |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+|`clothing_id` | `Integer` | Unique identifier of the garment in the database |
+|`img` | `string` | File name associated with the garment in Cloudflare R2 |
+
+**Example Response**
+```
+{
+  "outfits": [
+    {
+      "outfit_id": 7,
+      "timestamp": "2025-03-23T20:35:17.041Z",
+      "clothes": [
+        {
+          "clothing_id": 1,
+          "img": "alice_1743875203889.png"
+        },
+        {
+          "clothing_id": 4,
+          "img": "alice_1743875210746.png"
+        },
+        {
+          "clothing_id": 4,
+          "img": "alice_1743875210746.png"
+        }
+      ]
+    },
+    {
+      "outfit_id": 5,
+      "timestamp": "2025-01-25T20:35:17.041Z",
+      "clothes": [
+        {
+          "clothing_id": 3,
+          "img": "alice_1743875207169.png"
+        }
+      ]
+    },
+    {
+      "outfit_id": 4,
+      "timestamp": "2024-12-04T20:35:17.041Z",
+      "clothes": [
+        {
+          "clothing_id": 3,
+          "img": "alice_1743875207169.png"
+        }
+      ]
+    },
+    {
+      "outfit_id": 1,
+      "timestamp": "2024-03-01T20:35:17.041Z",
+      "clothes": [
+        {
+          "clothing_id": 2,
+          "img": "alice_1743875204437.png"
+        }
+      ]
+    }
+  ]
+}
+```
+
+**Source Code**
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/views.py#L264-L274)
+* [Query Execution](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/functions.py#L161-L183)
+* [Query Execution Function](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L4-L18)
+* [SQL Query](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/queries.py#L20-L35)
 
 ## `POST /image/process/`
 
