@@ -7,10 +7,6 @@
 ## `GET /recommendation/get/`
 
 ## `GET /outfits/get/`
-
-## `POST /outfit/post/`
-
-## `GET /utilization/get/`
 **Description**
 Returns up to 15 outfits that the user has most recently worn. If the user is using the app daily, this will translate to what they wore in the past two weeks. However, if the user's usage is more sparse, we will still show them outfits regardless of wear times.
 
@@ -102,6 +98,11 @@ Returns up to 15 outfits that the user has most recently worn. If the user is us
 * [Query Execution](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/functions.py#L161-L183)
 * [Query Execution Function](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L4-L18)
 * [SQL Query](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/queries.py#L20-L35)
+
+
+## `POST /outfit/post/`
+
+## `GET /utilization/get/`
 
 ## `POST /image/process/`
 
