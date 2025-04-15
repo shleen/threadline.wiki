@@ -3,9 +3,6 @@
 ## `GET /closet/get/`
 
 ## `GET /recommendation/get/`
-**Request Parameters**<br>
-**Response Codes**<br>
-**Returns**<br>
 
 ## `GET /outfits/get/`
 
@@ -18,6 +15,8 @@
 ## `GET /categories/get/`
 
 ## `GET /declutter/get/`
+Returns a list of JSON objects recommending items in the wardrobe that should be removed. Recommendation returns items whose most recent wear was more than a month ago from the present date (or never worn), were added to the wardrobe more than a month ago and is ordered in ascending order by the number of wears
+
 
 ## `POST /declutter/post/`
 
