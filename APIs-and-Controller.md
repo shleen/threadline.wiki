@@ -8,6 +8,7 @@
 
 ## `GET /outfits/get/`
 **Description**
+
 Returns up to 15 outfits that the user has most recently worn. If the user is using the app daily, this will translate to what they wore in the past two weeks. However, if the user's usage is more sparse, we will still show them outfits regardless of wear times.
 
 **Request Parameters**
@@ -104,6 +105,7 @@ Returns up to 15 outfits that the user has most recently worn. If the user is us
 
 ## `GET /utilization/get/`
 **Description**
+
 Returns garment wearing statistics to the user. This includes the most reworn garments for each type of clothing, the total percent utilization, and utilization of each type of their clothing all computed over the past month from present date.
 
 **Request Parameters**
@@ -190,7 +192,7 @@ Returns all tags to be used by the frontend in order to avoid hardcoding. Fields
 **Request Parameters**
 None. Tags are global across all users.
 
-** Response Codes**
+**Response Codes**
 | Code | Description |
 | ---- | ----------- |
 | `200 OK` | Success |
