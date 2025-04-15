@@ -30,11 +30,21 @@ Items are ordered in ascending order by the number of times they have been worn,
 | --------- | ---- | ----------- |
 | `username` | `string` | current user attempting to declutter |
 
-**Response Codes **
+**Response Codes**
 | Code | Description |
 | ---- | ----------- |
 | `200 OK` | Success |
-| `400 Bad Request | Username not provided |
+| `400 Bad Request` | Username not provided |
+
+**JSON Response**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `declutter` | List of JSON Objects | List of items recommended for the user to remove |
+| `id` | `Integer` | Unique database id for garment |
+| `img_filename` | `string` | Name of image file associated with garment stored in Cloudflare R2 |
+| `recent` | Nullable date time string | Date of garment's most recent wear. Can be null if never worn |
+| `wear_counts` | `Integer` | Non-negative integer counting the number of times a garment has been worn |
+
  
 
 
