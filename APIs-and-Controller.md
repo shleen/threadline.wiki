@@ -398,6 +398,10 @@ None
 
 Our django backend (hosted on either AWS or GCP) exposes the following endpoints. Note: these are provisional and may change as development progresses.
 
+## 3rd Party Weather API
+
+**Description**
+Threadline makes use of the [OpenWeatherMap](https://openweathermap.org/city/2643743) API to obtain real-time weather data to inform filtering decisions made in the recommendation algorithm. Namely, weather data is used by recommendation algorithm to exclude garments that are inappropriate for exterior conditions.
 
 | Method | Endpoint            | Description                                        | Parameters                                             | Response                                               |
 |--------|---------------------|----------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
