@@ -49,6 +49,83 @@ None. Tags are global across all users.
 | `type` | `string` | The type of clothing associated with the forthcoming subtypes |
 | `type` | List of strings | List of supported subtypes that belong to the above clothing type for tagging |
 
+## Example Response##
+```
+{
+  "type": [
+    "TOP",
+    "BOTTOM",
+    "OUTERWEAR",
+    "DRESS",
+    "SHOES"
+  ],
+  "occasion": [
+    "ACTIVE",
+    "CASUAL",
+    "FORMAL"
+  ],
+  "fit": [
+    "LOOSE",
+    "FITTED",
+    "TIGHT"
+  ],
+  "precip": [
+    "RAIN",
+    "SNOW"
+  ],
+  "subtype": [
+    {
+      "type": "TOP",
+      "subtypes": [
+        "ACTIVE",
+        "T_SHIRT",
+        "POLO",
+        "BUTTON_DOWN",
+        "HOODIE",
+        "SWEATER"
+      ]
+    },
+    {
+      "type": "BOTTOM",
+      "subtypes": [
+        "ACTIVE",
+        "JEANS",
+        "PANTS",
+        "SHORTS",
+        "SKIRT"
+      ]
+    },
+    {
+      "type": "DRESS",
+      "subtypes": [
+        "MINI",
+        "MIDI",
+        "MAXI"
+      ]
+    },
+    {
+      "type": "OUTERWEAR",
+      "subtypes": [
+        "JACKET",
+        "COAT"
+      ]
+    },
+    {
+      "type": "SHOES",
+      "subtypes": [
+        "ACTIVE",
+        "SNEAKERS",
+        "BOOTS",
+        "SANDALS_SLIDES"
+      ]
+    }
+  ],
+  "weather": [
+    "WINTER",
+    "SUMMER"
+  ]
+}
+```
 
 ## `GET /declutter/get/`
 **Description**
