@@ -16,8 +16,8 @@
 
 ## `GET /declutter/get/`
 Returns a list of JSON objects recommending items in the wardrobe that should be removed. Recommendation returns items that meet the following criteria following criteria:
-* Garment was never worn or most recent wear occurred more than a month ago from present date
-* Garment was added to the wardrobe more than a month ago from present date. This is to prevent new wardrobe items from being immediately suggested to remove.
+> * Garment was never worn or most recent wear occurred more than a month ago from present date
+> * Garment was added to the wardrobe more than a month ago from present date. This is to prevent new wardrobe items from being immediately suggested to remove. <br>
 Items are ordered in ascending order by the number of times they have been worn, such that those worn the least are shown first.
 
 
