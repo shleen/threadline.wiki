@@ -295,10 +295,33 @@ Items are ordered in ascending order by the number of times they have been worn,
 * [Query Execution Function](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L4-L18)
 * [SQL Query](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L289-L329)
 
- 
-
-
 ## `POST /declutter/post/`
+**Description**
+Receives a list of clothing ids to remove from the database. Deletion involves marking a garment as deleted instead of removing the record from the table.
+
+**Request Parameters**
+None
+
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | No ids provided or invalid ids provided |
+
+**Request JSON**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| ids | List of integers | Ids of clothing to mark as deleted
+
+**Example Request**
+```
+{
+    "ids": [1, 2, 3]
+}
+```
+
+**Source Code**
+[API Endpoint Controller](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/views.py#L349-L365)
 
 ## `GET /feed/get/`
 
