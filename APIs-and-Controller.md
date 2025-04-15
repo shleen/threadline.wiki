@@ -77,6 +77,12 @@ Items are ordered in ascending order by the number of times they have been worn,
 }
 ```
 
+**Source Code**
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/views.py#L337-L347)
+* [Query Execution](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/functions.py#L311-L315)
+* [Query Execution Function](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L4-L18)
+* [SQL Query](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L289-L329)
+
  
 
 
