@@ -49,7 +49,7 @@ None. Tags are global across all users.
 | `type` | `string` | The type of clothing associated with the forthcoming subtypes |
 | `type` | List of strings | List of supported subtypes that belong to the above clothing type for tagging |
 
-## Example Response##
+**Example Response**
 ```
 {
   "type": [
@@ -126,6 +126,12 @@ None. Tags are global across all users.
   ]
 }
 ```
+
+**Source Code**
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/views.py#L332-L335)
+* [Gathering Categories](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/functions.py#L33-L44)
+* [Database Fields For Categories](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/models.py#L13-L67)
+* [Globals Extracting Database Fields](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/models.py#L153-L170)
 
 ## `GET /declutter/get/`
 **Description**
