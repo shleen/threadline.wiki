@@ -103,6 +103,75 @@ Returns up to 15 outfits that the user has most recently worn. If the user is us
 ## `POST /outfit/post/`
 
 ## `GET /utilization/get/`
+**Description**
+Returns garment wearing statistics to the user. This includes the most reworn garments for each type of clothing, the total percent utilization, and utilization of each type of their clothing all computed over the past month from present date.
+
+**Request Parameters**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `username` | `string` | current user attempting to view analytics |
+
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | Username not provided |
+
+
+**JSON Response**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `utilization` | JSON Object | Encapsulates analytics data |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `TOTAL` | `float` | Total utilization percentage for the user's wardrobe |
+| `utilization' | List of JSON Objects | Encapsulates the type of clothing and its percent utilization |
+| `rewears` | List of JSON Objects | Garments that have been reworn the most |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `util_type` | `string` | The type of clothing for which the percentage is computed |
+| `percentage` | `float` | Percent utilization for the above type |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `id` | `Integer` | Unique id for garment from the database |
+|  `type` | `string` | Type of clothing of the reworn garment |
+| `img_filename` | `string` | File name associated with the garment stored in Cloudflare R2 |
+| `wears` | `Integer` | Number of times the garment was worn |
+
+**Example Response**
+```
+{
+  "utilization": {
+    "TOTAL": 0.25,
+    "utilization": [
+      {
+        "util_type": "TOP",
+        "percent": 0.25
+      }
+    ]
+  },
+  "rewears": [
+    {
+      "id": 4,
+      "type": "TOP",
+      "img_filename": "alice_1743875210746.png",
+      "wears": 2
+    }
+  ]
+}
+```
+
+**Source Code**
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/views.py#L276-L287)
+* [Compute Utilization Query Execution](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/functions.py#L187-L199)
+* [Compute Rewears Query Execution](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/functions.py#L201-L207)
+* [Query Execution Function](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L4-L18)
+* [Utilization SQL Query](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/queries.py#L38-L85)
+* [Rewears SQL Query](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/queries.py#L88-L136)
+
 
 ## `POST /image/process/`
 
