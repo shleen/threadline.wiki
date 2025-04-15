@@ -1,4 +1,27 @@
+## `GET /clothing/create/`
+
+## `GET /closet/get/`
+
+## `GET /recommendation/get/`
+
+## `GET /outfits/get/`
+
+## `POST /outfit/post/`
+
+## `GET /utilization/get/`
+
+## `POST /image/process/`
+
+## `GET /categories/get/`
+
+## `GET /declutter/get/`
+
+## `POST /declutter/post/`
+
+## `GET /feed/get/`
+
 Our django backend (hosted on either AWS or GCP) exposes the following endpoints. Note: these are provisional and may change as development progresses.
+
 
 | Method | Endpoint            | Description                                        | Parameters                                             | Response                                               |
 |--------|---------------------|----------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
@@ -13,6 +36,6 @@ Our django backend (hosted on either AWS or GCP) exposes the following endpoints
 | POST    | `/image/process`        | Given an image of a clothing item uploaded by the user, return the same image with its background removed and the two most dominate color | <pre>username: string, image: image file</pre> | <pre>color: int[] (R,G,B) values<br>image_base64:string (image encoded with base64)</pre>   |
 
 
-## `GET /clothing/create/`
+
 
 
