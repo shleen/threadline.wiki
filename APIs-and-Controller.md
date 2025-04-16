@@ -22,9 +22,14 @@ Create clothing item with the tags in the back end database and upload picture o
 | `green` | `int` | Green component of RGB value of clothing item's primary color (0-255)|
 | `green_secondary` | `int` | Green component of RGB value of clothing item's secondary color (0-255)|
 | `blue` | `int` | Blue component of RGB value of clothing item's primary color (0-255)|
-| `blue_secondary` | `int` | Blue component of RGB value of clothing item's secondary color (0-255)|, 
+| `blue_secondary` | `int` | Blue component of RGB value of clothing item's secondary color (0-255)|
 | `tags` | `{ [key: string]: string }` | Custom tags for clothing item in key-value pairs |
 
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | Username not provided |
 ## `GET /closet/get/`
 
 ## `GET /recommendation/get/`
