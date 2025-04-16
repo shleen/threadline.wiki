@@ -30,7 +30,6 @@ Create clothing item with the tags in the back end database and upload picture o
 | ---- | ----------- |
 | `200 OK` | Success |
 | `400 Bad Request` | Missing or invalid parameters |
-| `404 Not Found` | Username cannot be found |
 
 **Source Code**
 * [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L17-L138) 
