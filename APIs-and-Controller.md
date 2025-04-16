@@ -56,7 +56,7 @@ Returns all clothing items a user has stored in digital closet. Can optionally f
 | `400 Bad Request` | Username not provided |
 | `404 Not Found` | Username cannot be found |
 
-** Example Response**
+**Example Response**
 ```
 $ curl https://<SERVER_DOMAIN>/closet/get?username=bob&type=TOP
 
