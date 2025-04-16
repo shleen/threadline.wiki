@@ -33,6 +33,8 @@ Create clothing item with the tags in the back end database and upload picture o
 
 **Source Code**
 * [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L17-L138) 
+* [Image file Temporary Storage](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/functions.py#L216-L225)
+* [RGB to CIELAB Conversion Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/utils.py#L20-L54)
 
 
 ## `GET /closet/get/`
