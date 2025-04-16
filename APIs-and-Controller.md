@@ -93,8 +93,7 @@ $ curl https://<SERVER_DOMAIN>/closet/get?username=bob&type=TOP
 				255,
 				0
 			]
-		},
-...
+		}, ...
 }
 ```
 ## `GET /recommendation/get/`
