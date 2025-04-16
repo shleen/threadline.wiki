@@ -77,13 +77,13 @@ This module serves as the interface between the frontend and the backend. Allows
 ## Cloud Server (AWS)
 
 ### Database (PostgreSQL):
-This module stores all structured data for the application and manages user data, clothing metadata, outfit combinations, and social interactions.
-
-- `core_users` table: Records user ids and usernames.
-- `core_clothing` table: Records data about individual garments such as the data created, color, fit, subtype, type, occasion, weather, precipitation, and its owner.
-- `core_outfit` table: Records outfits uniquely and their dates worn.
-- `core_outfititem` table: Tracks the garment-outfit relation. That is, it records what garments were worn in what outfits.
-- `core_tags` table: Custom tags created by the user as additional metadata, associated with garments.
+| Table | Description |
+| ----- | ----------- |
+| `core_users` | Records user ids and usernames |
+| `core_clothing` | Records data about individual garments such as the data created, color, fit, subtype, type, occasion, weather, precipitation, and its owner. |
+| `core_outfit` | Records outfits uniquely and their dates worn |
+| `core_outfititem` | Tracks the garment-outfit relation. That is, it records what garments were worn in what outfits |
+| `core_tags` | Custom tags created by the user as additional metadata, associated with garments |
 
 ### File Storage (Cloudflare R2 Object Storeage):
 This module handles storing and retrieving all clothing images and related media files.
