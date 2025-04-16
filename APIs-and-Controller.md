@@ -17,7 +17,13 @@ Create clothing item with the tags in the back end database and upload picture o
 | `occasion` | `string` | Occasion of clothing (For example, casual or formal?) | 
 | `winter` | `boolean` | Is this piece of clothing suitable for winter? | 
 | `image`  | File | PNG image file of the clothing item, should have its background removed via `/image/process` |
-<br>red: int,<br>red_secondary: int,<br>green: int,<br>green_secondary: int,<br>blue: int,<br>blue_secondary: int, <br>tags: { [key: string]: string }<br></pre>
+| `red` | `int` | Red component of RGB value of clothing item's primary color (0-255)|
+| `red_secondary` | `int` | Red component of RGB value of clothing item's secondary color (0-255)|
+| `green` | `int` | Green component of RGB value of clothing item's primary color (0-255)|
+| `green_secondary` | `int` | Green component of RGB value of clothing item's secondary color (0-255)|
+| `blue` | `int` | Blue component of RGB value of clothing item's primary color (0-255)|
+| `blue_secondary` | `int` | Blue component of RGB value of clothing item's secondary color (0-255)|, 
+<br>tags: { [key: string]: string }<br></pre>
 
 ## `GET /closet/get/`
 
