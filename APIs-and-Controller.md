@@ -23,7 +23,7 @@ Create clothing item with the tags in the back end database and upload picture o
 | `green_secondary` | `int` | Green component of RGB value of clothing item's secondary color (0-255)|
 | `blue` | `int` | Blue component of RGB value of clothing item's primary color (0-255)|
 | `blue_secondary` | `int` | Blue component of RGB value of clothing item's secondary color (0-255)|, 
-<br>tags: { [key: string]: string }<br></pre>
+| `tags` | `{ [key: string]: string }` | Custom tags for clothing item in key-value pairs |
 
 ## `GET /closet/get/`
 
