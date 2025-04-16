@@ -96,6 +96,9 @@ $ curl https://<SERVER_DOMAIN>/closet/get?username=bob&type=TOP
 		}, ...
 }
 ```
+**Source Code**
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L140-L182)
+
 ## `GET /recommendation/get/`
 
 ## `GET /outfits/get/`
