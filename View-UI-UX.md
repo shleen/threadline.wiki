@@ -30,7 +30,7 @@ The log outfit view empowers the user to manually choose an outfit from their wa
 
 ## Viewing previous outfits
 
-<img width="382" alt="Screenshot 2025-04-16 at 3 38 40 PM" src="https://github.com/user-attachments/assets/9793fa7e-ad83-4f2a-a901-990f1933abea" />
+<img width="268" alt="Screenshot 2025-04-16 at 4 02 34 PM" src="https://github.com/user-attachments/assets/154843ab-4a44-42d7-977b-94a2195a626d" />
 
 The previous outfits view empowers the user to learn and analyzer their style habits more qualitatively be examining what they have worn in the past. The view presents a scrollable list of up to 15 previously worn outfits. Each tile contains that was worn in that outfit and the timestamp of when it was worn. Outfits worn more recently appear closer to the top of the screen. If all garments do not fit on a tile, the user can scroll horizontally on it to reveal the remaining items in the outfit. Overall, this view is intended to be less quantitive than other components of the app like the item ranking phase in the recommendation algorithm or analytics view and seeks to provide the user with fast style inspiration.
 
