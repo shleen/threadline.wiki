@@ -46,11 +46,11 @@ When the recommendation produces a set of outfits for the user, it will display 
 The recommendation view has been refined due to usability testing results. For 5 tasks that involved this UI flow, only 2 tasks had a non-zero percent success rate and of those successfully completed, their success rates were 37.5% and 50%. This indicated to us that the recommendation flow prevent the app from delivering value. Namely, users struggled to generate a new recommended outfit when one was already presented so we added a shuffle icon with arrows to navigate between outfits. Additionally users struggled to customize a recommended outfit by either adding a new layer or replacing an item. To improve this aspect, a pencil icon button was added to encompass the customization functionality leading to a cleaner and more intuitive design. This also removed several large buttons in the view by which users were confused.
 
 ## Viewing all wardrobe items
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/bdc0ef45-fa1d-476e-8478-d0d0769e3e82" />
 
-- User can see entire wardrobe in one place
-- Tap an item to see more info
-- They can also filter their items by their tags to quickly zoom in on specific categories. For example, viewing all "PANTS", or viewing all clothing items that are tagged with a "FORMAL" occasion.
+<img width="702" alt="Screenshot 2025-04-16 at 2 43 06 PM" src="https://github.com/user-attachments/assets/1e3fd9a5-1cd1-4a0c-9bbe-123fea9b8c43" />
+
+This view enables the user to view all garments in their entire wardrobe in one place by presenting the items as a scrollable grid of tiles. If a user taps a tile with an image of their clothing, a pop-up window will appear with more information about the particular garment including an enlarged image, custom tags, type, subtype, fit, and occasion. The garment can be removed from the wardrobe by tapping the trash button which will dismiss the pop-up, redirect the user to the wardrobe, and it can be seen that the item will was removed immediately. The user can also dismiss the pop-up by pressing "done".
+
 
 ## Wardrobe analytics
 <img width="1531" alt="image" src="https://github.com/user-attachments/assets/f6496a3a-56e8-43fc-abc6-6548a6824968" />
