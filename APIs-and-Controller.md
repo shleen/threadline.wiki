@@ -55,6 +55,8 @@ Returns all clothing items a user has stored in digital closet. Can optionally f
 | `400 Bad Request` | Username not provided |
 | `404 Not Found` | Username cannot be found |
 
+**JSON Response**
+
 **Example Response**
 ```
 $ curl https://<SERVER_DOMAIN>/closet/get?username=bob&type=TOP
@@ -132,6 +134,7 @@ Returns up to 15 outfits that the user has most recently worn. If the user is us
 | --- | ---- | ----------- |
 |`clothing_id` | `Integer` | Unique identifier of the garment in the database |
 |`img` | `string` | File name associated with the garment in Cloudflare R2 |
+
 
 **Example Response**
 ```
@@ -271,9 +274,38 @@ Returns garment wearing statistics to the user. This includes the most reworn ga
 
 
 ## `POST /image/process/`
+**Description**
+Takes a PNG image of a clothing item, returns its primary and secondary colors in RGB as well as the image with its background removed in the form of a base64 encoded string
+
+**Request Parameters**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `username` | `string` | current user attempting to process image |
+| `image` | File | PNG image file of clothing item |
+
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | File format is not PNG |
+
+**JSON Response**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `colors` | `int[][]` | Primary and Secondary colors of the clothing item in RGB values |
+| `image_base64` | `string` | Image with background removed encoded in base64 |
+
+**Example Response**
+```
+{
+	"colors": "[[90, 90, 70], [202, 202, 200]]",
+	"image_base64": <IMAGE_DATA_BASE64_ENCODED>
+}
+```
 
 ## `GET /categories/get/`
 **Description**
+
 
 Returns all tags to be used by the frontend in order to avoid hardcoding. Fields include: 
 > * Clothing types
