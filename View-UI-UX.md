@@ -29,11 +29,10 @@ THIS SECTION NEEDS AN UPDATED IMAGE AND DESCRIPTION
 The log outfit view empowers the user to manually choose an outfit from their wardrobe. The view presents the tile grid of garments from the wardrobe view and the user can select items to add to their wardrobe. Users can select as many items as they would like and selected items are confirmed by the checkmark icon on the tile. When finished, the "Done" button is pressed and the garments are sent to server to record the outfit in the database with a timestamp. The user can also choose to upload a photo of their "outfit of the day" (OOTD) instead of selecting the garments manually.
 
 ## Viewing previous outfits
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/d39301c3-3bb2-43bb-8a2b-3f17670e4b37" />
 
-- User can see what they have been wearing at a glance
-- Lets users learn and analyze their style preferences and habits
-- Provides basic inspiration for what to wear
+<img width="382" alt="Screenshot 2025-04-16 at 3 38 40 PM" src="https://github.com/user-attachments/assets/9793fa7e-ad83-4f2a-a901-990f1933abea" />
+
+The previous outfits view empowers the user to learn and analyzer their style habits more qualitatively be examining what they have worn in the past. The view presents a scrollable list of up to 15 previously worn outfits. Each tile contains that was worn in that outfit and the timestamp of when it was worn. Outfits worn more recently appear closer to the top of the screen. If all garments do not fit on a tile, the user can scroll horizontally on it to reveal the remaining items in the outfit. Overall, this view is intended to be less quantitive than other components of the app like the item ranking phase in the recommendation algorithm or analytics view and seeks to provide the user with fast style inspiration.
 
 ## Recommendation View
 THIS SECTION NEEDS AN UPDATED IMAGE AND (possibly) UPDATED DESCRIPTION
