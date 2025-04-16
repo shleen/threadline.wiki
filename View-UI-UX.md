@@ -15,7 +15,7 @@ THIS SECTION NEEDS AN UPDATED IMAGE AND DESCRIPTION
     - We chose to add more labels and descriptions after seeing that our usability test participants were prone to feeling lost while using the app. We heard this in verbal feedback, and also in observing that 5 of 9 test subjects took at least twice the expected number of clicks for at least two separate tasks. 
 
 ## Upload and Tag Item Flow
-<img width="1531" alt="image" src="https://github.com/user-attachments/assets/3b953569-fd1e-4b66-bfae-a134f74c228f" />
+THIS SECTION NEEDS AN UPDATED IMAGE AND DESCRIPTION
 
 - Users can upload clothing items easily by taking a photo or choosing one from their gallery. The app automatically removes the image background.
 - Users can make use of a combination of pre-determined and customizable tags for each piece of clothing
