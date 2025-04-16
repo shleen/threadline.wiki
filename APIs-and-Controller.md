@@ -46,7 +46,8 @@ Returns all clothing items a user has stored in digital closet. Can optionally f
 **Request Parameters**
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
-| `username` | `string` | Current user attempting to use 
+| `username` | `string` | Current user attempting to get closet |
+| `type` | `string` | Type of clothing to filter by |
 
 **Response Codes**
 | Code | Description |
@@ -56,6 +57,16 @@ Returns all clothing items a user has stored in digital closet. Can optionally f
 | `404 Not Found` | Username cannot be found |
 
 **JSON Response**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `items` | List of JSON objects | List of clothing item matching the query |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `id` | `int` | Global unique ID of clothing item |
+| `type` | `string` | Type of clothing item |
+| `subtype` | `string` | Subtype of clothing item |
+| `img_filename` | `string` | Filename of the image of the clothing item |
 
 **Example Response**
 ```
