@@ -51,6 +51,7 @@ The recommendation view has been refined due to usability testing results. For 5
 
 This view enables the user to view all garments in their entire wardrobe in one place by presenting the items as a scrollable grid of tiles. If a user taps a tile with an image of their clothing, a pop-up window will appear with more information about the particular garment including an enlarged image, custom tags, type, subtype, fit, and occasion. The garment can be removed from the wardrobe by tapping the trash button which will dismiss the pop-up, redirect the user to the wardrobe, and it can be seen that the item will was removed immediately. The user can also dismiss the pop-up by pressing "done".
 
+The wardrobe is accessible from only the home screen by pressing the "Browse your wardrobe button." This is to simply flow for accessing the wardrobe because we found that only 50% of test participants could access the wardrobe in 2 clicks or less.
 
 ## Wardrobe analytics
 <img width="1531" alt="image" src="https://github.com/user-attachments/assets/f6496a3a-56e8-43fc-abc6-6548a6824968" />
