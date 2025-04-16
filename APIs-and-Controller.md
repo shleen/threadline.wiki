@@ -12,8 +12,8 @@ Create clothing item with the tags in the back end database and upload picture o
 | `type` | `string` | clothing item type (For Example, top, bottom, or shoes?) | 
 | `subtype` | `string` | clothing item subtype (For example, T-Shirt, Shorts, or Sneakers?) |
 | `fit` | `string` | clothing item fit |
-| `layerable`| `boolean` | If the clothing item can be added into a layered outfit |
-| `precip` | `string` | Is the clothing suitable for rainy or snowy weather? | 
+| `layerable`| `boolean` | Optional, If the clothing item can be added into a layered outfit, default is False |
+| `precip` | `string` | Optional, Is the clothing suitable for rainy or snowy weather? Default is null | 
 | `occasion` | `string` | Occasion of clothing (For example, casual or formal?) | 
 | `winter` | `boolean` | Is this piece of clothing suitable for winter? | 
 | `image`  | File | PNG image file of the clothing item, should have its background removed via `/image/process` |
@@ -23,7 +23,7 @@ Create clothing item with the tags in the back end database and upload picture o
 | `green_secondary` | `int` | Green component of RGB value of clothing item's secondary color (0-255)|
 | `blue` | `int` | Blue component of RGB value of clothing item's primary color (0-255)|
 | `blue_secondary` | `int` | Blue component of RGB value of clothing item's secondary color (0-255)|
-| `tags` | `{ [key: string]: string }` | Custom tags for clothing item in key-value pairs |
+| `tags` | `{ [key: string]: string }` | Optional, Custom tags for clothing item in key-value pairs |
 
 **Response Codes**
 | Code | Description |
