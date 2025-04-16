@@ -30,6 +30,7 @@ Create clothing item with the tags in the back end database and upload picture o
 | ---- | ----------- |
 | `200 OK` | Success |
 | `400 Bad Request` | Missing or invalid parameters |
+| `404 Not Found` | Username cannot be found |
 
 **Source Code**
 * [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L17-L138) 
@@ -39,6 +40,14 @@ Create clothing item with the tags in the back end database and upload picture o
 
 
 ## `GET /closet/get/`
+**Description**
+
+Returns all clothing items a user has stored in digital closet. Can optionally filter by type.
+
+**Request Parameters**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `username` | `string` | Current user attempting to use 
 
 ## `GET /recommendation/get/`
 
@@ -57,6 +66,7 @@ Returns up to 15 outfits that the user has most recently worn. If the user is us
 | ---- | ----------- |
 | `200 OK` | Success |
 | `400 Bad Request` | Username not provided |
+| `404 Not Found` | Username cannot be found |
 
 **JSON Response**
 | Key | Type | Description |
