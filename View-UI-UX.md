@@ -53,11 +53,10 @@ This view enables the user to view all garments in their entire wardrobe in one 
 The wardrobe is accessible from only the home screen by pressing the "Browse your wardrobe button." This is to simply flow for accessing the wardrobe because we found that only 50% of test participants could access the wardrobe in 2 clicks or less.
 
 ## Wardrobe analytics
-<img width="1531" alt="image" src="https://github.com/user-attachments/assets/f6496a3a-56e8-43fc-abc6-6548a6824968" />
 
-- Shows proportion of wardrobe recently used and recommendations for items to declutter
-- Users can archive items they want to declutter
-- Provides item-specific analytics
+<img width="668" alt="Screenshot 2025-04-16 at 3 40 07 PM" src="https://github.com/user-attachments/assets/c7d9e255-1fb1-4def-a086-78155718eac3" />
+
+The statistics or "analytics" view presents the user with data about their item wearing habits over the past month. As a circular progress bar, the user is shown what percentage of their entire wardrobe was worn over the past month. Beneath this stat, the app displays usage percentages on an individual clothing type basis. Specifically, of the garments worn in the past month, it shows what percentage were tops, bottoms, etc. Note: not all types are listed. A clothing type will only have a percentage if the user has worn that type in the past month. This is because the analytics view tracks wearing habits on a month-to-day basis. Finally, the bottom of the view presents the most reworn items for each clothing type in the past month.
 
 ## Decluttering Help
 
