@@ -29,7 +29,7 @@ Create clothing item with the tags in the back end database and upload picture o
 | Code | Description |
 | ---- | ----------- |
 | `200 OK` | Success |
-| `400 Bad Request` | Required Parameters not provided or invalid value for fields |
+| `400 Bad Request` | Missing or invalid parameters |
 
 ## `GET /closet/get/`
 
