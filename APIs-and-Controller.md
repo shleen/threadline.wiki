@@ -67,6 +67,20 @@ Returns all clothing items a user has stored in digital closet. Can optionally f
 | `type` | `string` | Type of clothing item |
 | `subtype` | `string` | Subtype of clothing item |
 | `img_filename` | `string` | Filename of the image of the clothing item |
+| `fit` | `string` | Fit of clothing item |
+| `layerable` | `bool` | Is the clothing item allowed to appear in a layered outfit? |
+| `precip` | `string` | Precipitation of clothing item |
+| `occasion` | `string` | Occasion of clothing item |
+| `weather` | `string` | Weather of clothing item |
+| `created_at` | `string` | Datetime string the clothing item was created at |
+| `tags` | List of JSON Objects | Custom tags added by the user |
+| `colors_primary` | List of ints | RGB value of primary color |
+| `colors_secondary` | List of ints | RGB value of secondary color |
+
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `label` | `string` | Label of the tag |
+| `value` | `string` | value of the tag |
 
 **Example Response**
 ```
