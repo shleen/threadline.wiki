@@ -52,12 +52,15 @@ The recommendation view has been refined due to usability testing results. For 5
 - Tap an item to see more info
 - They can also filter their items by their tags to quickly zoom in on specific categories. For example, viewing all "PANTS", or viewing all clothing items that are tagged with a "FORMAL" occasion.
 
-## Wardrobe analytics and decluttering help
+## Wardrobe analytics
 <img width="1531" alt="image" src="https://github.com/user-attachments/assets/f6496a3a-56e8-43fc-abc6-6548a6824968" />
 
 - Shows proportion of wardrobe recently used and recommendations for items to declutter
 - Users can archive items they want to declutter
 - Provides item-specific analytics
 
+## Decluttering Help
+
+<img width="887" alt="Screenshot 2025-04-16 at 2 22 09 PM" src="https://github.com/user-attachments/assets/a1714305-3330-4051-9dbd-5a13ebd99852" />
 
 
