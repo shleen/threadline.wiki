@@ -49,6 +49,54 @@ Returns all clothing items a user has stored in digital closet. Can optionally f
 | --------- | ---- | ----------- |
 | `username` | `string` | Current user attempting to use 
 
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | Username not provided |
+| `404 Not Found` | Username cannot be found |
+
+** Example Response**
+```
+$ curl https://<SERVER_DOMAIN>/closet/get?username=bob&type=TOP
+
+{
+	"items": [
+		{
+			"id": 103,
+			"type": "TOP",
+			"subtype": "T-SHIRT",
+			"img_filename": "bob_1744329365307.png",
+			"fit": "TIGHT",
+			"layerable": false,
+			"precip": "RAIN",
+			"occasion": "ACTIVE",
+			"weather": "WINTER",
+			"created_at": "2025-04-10T23:56:05.584Z",
+			"tags": [
+				{
+					"label": "brand",
+					"value": "brand_2"
+				},
+				{
+					"label": "random",
+					"value": "tag_486"
+				}
+			],
+			"colors_primary": [
+				255,
+				63,
+				0
+			],
+			"colors_secondary": [
+				0,
+				255,
+				0
+			]
+		},
+...
+}
+```
 ## `GET /recommendation/get/`
 
 ## `GET /outfits/get/`
@@ -66,7 +114,6 @@ Returns up to 15 outfits that the user has most recently worn. If the user is us
 | ---- | ----------- |
 | `200 OK` | Success |
 | `400 Bad Request` | Username not provided |
-| `404 Not Found` | Username cannot be found |
 
 **JSON Response**
 | Key | Type | Description |
