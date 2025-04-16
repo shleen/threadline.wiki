@@ -63,4 +63,6 @@ The recommendation view has been refined due to usability testing results. For 5
 
 <img width="887" alt="Screenshot 2025-04-16 at 2 22 09 PM" src="https://github.com/user-attachments/assets/a1714305-3330-4051-9dbd-5a13ebd99852" />
 
+The declutter view presents the user with the garments in their wardrobe that have not been worn in more than a month. They are presented to the user, 3 at a time, where those who have been worn the least in this time frame are shown first. Garments that were added within the past month but never worn will not be recommended for decluttering in order to account for the situation where a user buys a new garment and immediately adds it to the app. Pressing one of the trash icons will remove the garment from the wardrobe. It will also display the next recommended item to declutter to the user. Pressing the "declutter all" button will remove all three items present from the wardrobe and present more recommendations if they are available. If there are no more recommendations to the declutter, the view will display a message indicating this.
+
 
