@@ -26,10 +26,6 @@
 
 The log outfit view empowers the user to manually choose an outfit from their wardrobe. The view presents the tile grid of garments from the wardrobe view and the user can select items to add to their wardrobe. Users can select as many items as they would like and selected items are confirmed by the checkmark icon on the tile. When finished, the "Done" button is pressed and the garments are sent to server to record the outfit in the database with a timestamp. The user can also choose to upload a photo of their "outfit of the day" (OOTD) instead of selecting the garments manually.
 
-- Select from all wardrobe items
-- Users can select as many items as they want
-- Logs an outfit with the current datetime. The user can view their previously logged outfits, and these will be used to recommend further outfits to the user. This data also feeds into the wardrobe utilization feature.
-
 ## Viewing previous outfits
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/d39301c3-3bb2-43bb-8a2b-3f17670e4b37" />
 
