@@ -98,6 +98,7 @@ $ curl https://<SERVER_DOMAIN>/closet/get?username=bob&type=TOP
 ```
 **Source Code**
 * [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L140-L182)
+* [CIELAB to RGB Conversion Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/utils.py#L56-L85)
 
 ## `GET /recommendation/get/`
 
