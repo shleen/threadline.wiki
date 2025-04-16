@@ -303,6 +303,13 @@ Takes a PNG image of a clothing item, returns its primary and secondary colors i
 }
 ```
 
+**Source Code**
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L294-L335)
+* [Image File Temporary Storage Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/functions.py#L216-L225)
+* [Image Background Removal Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/functions.py#L228-L231)
+* [Color Palette Extraction Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/functions.py#L235-L237)
+* [Image Compression Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/functions.py#L210-L213)
+
 ## `GET /categories/get/`
 **Description**
 
