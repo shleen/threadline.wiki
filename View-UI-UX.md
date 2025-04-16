@@ -21,7 +21,10 @@
     - Customizable tags can be used by the user for organization
 
 ## Log an Outfit
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/996229a1-c5a8-432d-a644-35560f438d91" />
+
+<img width="678" alt="Screenshot 2025-04-16 at 2 59 33 PM" src="https://github.com/user-attachments/assets/f56d2963-84cd-435f-bcfb-f30064acebed" />
+
+The log outfit view empowers the user to manually choose an outfit from their wardrobe. The view presents the tile grid of garments from the wardrobe view and the user can select items to add to their wardrobe. Users can select as many items as they would like and selected items are confirmed by the checkmark icon on the tile. When finished, the "Done" button is pressed and the garments are sent to server to record the outfit in the database with a timestamp. The user can also choose to upload a photo of their "outfit of the day" (OOTD) instead of selecting the garments manually.
 
 - Select from all wardrobe items
 - Users can select as many items as they want
