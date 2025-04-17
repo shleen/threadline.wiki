@@ -14,7 +14,8 @@
 # Contributions
 ## Andrew Yang
 ## Andrew James Wilks-Millard
-## Haoying Cao
+## Haoying (Brian) Cao
+Brian contributed mainly to the backend of the application. He was responsible for helping implement clothing item upload. He also helped to create the endpoint for image background removal and color extraction. He also helped setting up and maintaining the back end server and database for demonstration.
 ## James Choi
 ## Ryan Amirthan Stephen
 ## Stephen Barstys
