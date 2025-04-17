@@ -22,25 +22,25 @@ For all three of the following sections, you'll need a copy of the repo. Clone i
 3. Install requirements `pip install -r requirements.txt`
 4. Run the server `python manage.py runserver`
 5. [Optional] Configure systemd service
-```
-[Unit]
-Description=Threadline Backend
-Requires=postgresql.service
-After=network.target
-StartLimitIntervalSec=0
+   ```
+   [Unit]
+   Description=Threadline Backend
+   Requires=postgresql.service
+   After=network.target
+   StartLimitIntervalSec=0
 
-[Service]
-Type=simple
-Restart=on-failure
-RestartSec=1
-User=<YOUR_USER>
-Group=<YOUR_GROUP>
-WorkingDirectory=<BACKEND_DIR>
-ExecStart=<BACKEND_DIR>/venv/bin/python <BACKEND_DIR>manage.py runserver
+   [Service]
+   Type=simple
+   Restart=on-failure
+   RestartSec=1
+   User=<YOUR_USER>
+   Group=<YOUR_GROUP>
+   WorkingDirectory=<BACKEND_DIR>
+   ExecStart=<BACKEND_DIR>/venv/bin/python <BACKEND_DIR>manage.py runserver
 
-[Install]
-WantedBy=multi-user.target
-```
+   [Install]
+   WantedBy=multi-user.target
+   ```
 
 Tips!
 1. Once you're running the backend, you can test the endpoints using [HTTPie](https://httpie.io/cli) or Postman, or cURL. For example, you can send a POST request to `/clothing/create` using HTTPie with `http -f POST http://127.0.0.1:8000/clothing/create username=sheline type=shirt fit=loose occasion=casual winter=0 image@~/Desktop/shirt.png`
