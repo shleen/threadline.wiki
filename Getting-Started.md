@@ -36,7 +36,7 @@ For all three of the following sections, you'll need a copy of the repo. Clone i
    User=<YOUR_USER>
    Group=<YOUR_GROUP>
    WorkingDirectory=<BACKEND_DIR>
-   ExecStart=<BACKEND_DIR>/venv/bin/python <BACKEND_DIR>manage.py runserver
+   ExecStart=<BACKEND_DIR>/venv/bin/python <BACKEND_DIR>/manage.py runserver
 
    [Install]
    WantedBy=multi-user.target
