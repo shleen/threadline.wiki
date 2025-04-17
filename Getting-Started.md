@@ -97,5 +97,6 @@ Libraries:
 - [Colorthief for color extraction](https://github.com/fengsp/color-thief-py)
 - [Pillow for image processing](https://github.com/python-pillow/Pillow)
 - [Rembg for image background removal](https://github.com/danielgatis/rembg)
+
 APIs:
 - [OpenWeatherMap API](https://openweathermap.org/city/2643743)
