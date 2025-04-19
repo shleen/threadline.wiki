@@ -19,9 +19,19 @@ This module handles all user interactions and visual display, providing intuitiv
 - URLSession for REST API calls
 
 ## Core Engine
-### Analytics: Stephen
-### Recommendations: Stephen
-### Previous Outfits: Stephen
+
+### Analytics
+
+The analytics component of the backend returns insightful statistics about clothing wearing habits to the frontend for display. This is performed by calling an API endpoint on our server. The first piece of data returned is the total percent of the wardrobe the user has utilized within the past month. Following this, the server returns for every type of clothing that a user has worn in the last month (i.e, bottoms, dresses, etc.) what percentage of that type has been worn. If a particular type has not been worn it will not be displayed. Finally, the backend returns for each type the garment that has been worn the most in the month along with the number of wears.
+### Recommendations:
+
+The recommendation component of the backend relies on an algorithm pipeline with weather filtering, item ranking, outfit formation, and layering stages to suggest pre-formed outfits to the user. The weather filtering stage relies on the OpenWeatherMap API (see below) for forecast insights and outfit formation utilizes color data extracted from a clothing image using the ColorThief library.
+
+For a more detailed treatment of the recommendation algorithm, please consult its [specification](https://github.com/shleen/threadline/wiki/Recommendation-Algorithm) in the Wiki
+
+### Previous Outfits:
+By calling an API endpoint, the backend will return to the user up to 15 of their most recently worn outfits with a timestamp for each. The outfits are sorted in reverse order by time (i.e, the most recently worn outfit comes first).
+
 ### Closet CRUD:
 ### Social Features:
 ### Logging Outfits:
@@ -47,6 +57,8 @@ Image processing and retrieval is critical to Threadline. Therefore, we rely on 
 
 
 ## OpenWeatherMap APIs
+Threadline uses the [OpenWeatherMap](https://openweathermap.org/city/2643743) API for weather insights.
+
 This service provides real-time weather data used to filter and recommend appropriate outfits based on current conditions. The server calls the `https://api.openweathermap.org/data/2.5/weather` endpoint supplying an API key, latitude, longitude, and unit system as query parameters. The backend will then consume the JSON response and interpret it to classify weather conditions. In particular, temperatures are given in Fahrenheit which are then compared against ranges that map to different seasons like Summer or Winter. As for precipitation, the API response contains an id value for this condition. If the is in the range [200, 599], rain is predicted, and if it is in [600, 699] snow is predicted. The season and precipitation classifications are then used by the ranking stage of the algorithm to pull items from the database that are only appropriate for this weather. 
 
 
