@@ -4,7 +4,8 @@
 
 
 # Engine architecture
-<img width="1373" alt="Screenshot 2025-04-19 at 4 09 05 PM" src="https://github.com/user-attachments/assets/6dabd244-a42c-4105-9664-a3cb7d8039f6" />
+<img width="1339" alt="Screenshot 2025-04-19 at 7 09 14 PM" src="https://github.com/user-attachments/assets/f9754c3b-9783-49a6-9da8-d4909edcc663" />
+
 
 
 ## Frontend: Ryan
