@@ -1,5 +1,6 @@
 #ALL SECTIONS NEED CODE LINKS
 
+
 # Full UI/UX Flow Diagram
 <img width="1531" alt="image" src="https://github.com/user-attachments/assets/b3ebdba7-1908-4ed0-82a1-19621b6a2ce9" />
 
@@ -8,11 +9,15 @@
 # UI/UX Design
 
 ## Home Screen
-THIS SECTION NEEDS AN UPDATED IMAGE AND DESCRIPTION
+<img width="531" alt="image" src="https://github.com/user-attachments/assets/9e1e9518-d093-48de-b2a9-c11dcf94b6ed" />
 
-- All core features are 1 click away from the home screen. e.g. Creating clothing, logging an outfit, getting an outfit recommendation, viewing wardrobe analytics.
-- Features that are "novel" are labelled with a title and in some cases a description to help the user understand the available features and how to get there.
-    - We chose to add more labels and descriptions after seeing that our usability test participants were prone to feeling lost while using the app. We heard this in verbal feedback, and also in observing that 5 of 9 test subjects took at least twice the expected number of clicks for at least two separate tasks. 
+The homepage is probably the screen that the user will spend the most time on, so we spent a lot of time thinking it through. Firstly, we've made all core features 1 click away (or even 0 clicks away!) from the home screen. e.g. Creating clothing, logging an outfit, viewing wardrobe analytics. Features that are "novel", for example, logging an outfit, are labelled with a title and in some cases a description to help the user understand the available features and how to get there.
+
+There is a navbar at the bottom of the screen with intuitive icons. After analyzing our usability testing results, we decided to add labels to these icons as well, because our usability testing participants were prone to feeling lost while navigating around the app. We heard this in verbal feedback, and also in observing that 5 of 9 test subjects took at least twice the expected number of clicks for at least two separate tasks. 
+
+The homepage also has a recommendation section, where outfit recommendations are eagerly generated, based on the items in the users wardrobe, and the current weather. The users are able to click into each outfit to modify them or log the outfit.
+
+Finally, the homepage also has a social feed, where users can look at their own outfit images as well as those from other users. This feature allows them to share with the community what they've been wearing, how outfits have turned out, and to see other users' outfits for inspiration.
 
 ## Upload and Tag Item Flow
 THIS SECTION NEEDS AN UPDATED IMAGE AND DESCRIPTION
