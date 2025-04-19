@@ -242,6 +242,8 @@ Allows users to log what they are wearing for the day. They can optionally provi
 | `200 OK` | Success |
 | `400 Bad Request` | Missing/Invalid Parameter or Cloudflare Upload error |
 
+**Source Code**
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/backend/apps/core/views.py#L184-L238)
 
 ## `GET /utilization/get/`
 **Description**
