@@ -24,6 +24,9 @@ This module handles all user interactions and visual display, providing intuitiv
 ### Analytics
 
 The analytics component of the backend returns insightful statistics about clothing wearing habits to the frontend for display. This is performed by calling an API endpoint on our server. The first piece of data returned is the total percent of the wardrobe the user has utilized within the past month. Following this, the server returns for every type of clothing that a user has worn in the last month (i.e, bottoms, dresses, etc.) what percentage of that type has been worn. If a particular type has not been worn it will not be displayed. Finally, the backend returns for each type the garment that has been worn the most in the month along with the number of wears.
+
+Beyond providing wardrobe statistics, the analytics component also provides declutter recommendations to a separate view on the frontend via a different endpoint than the utilization information (see API documentation for more detail). The declutter recommendations consist of suggesting that the user delete items that were last worn more than a month ago (or never worn at all) and orders them in ascending order by the number of times they have been worn. Note, this recommendation will not include items that were added to the wardrobe within the last month so the backend does not suggest that the user remove items they have just acquired and have not had time to wear.
+
 ### Recommendations:
 
 The recommendation component of the backend relies on an algorithm pipeline with weather filtering, item ranking, outfit formation, and layering stages to suggest pre-formed outfits to the user. The weather filtering stage relies on the OpenWeatherMap API (see below) for forecast insights and outfit formation utilizes color data extracted from a clothing image using the ColorThief library.
@@ -57,7 +60,7 @@ Our Django API connects to and performs queries on a Postgres Database. We defin
 Image processing and retrieval is critical to Threadline. Therefore, we rely on Cloudflare's R2 Object Storage to host image files of user clothing. On file upload, the backend will perform image processing tasks like color detection and background removal and will then push the processed image to R2 for storage and record the file path in the database. On the frontend, the app will receive image information from the server in the form of a file path. It will use this path in combination with the domain for the R2 object storage to fetch the image directly from cloudflare.
 
 
-## OpenWeatherMap APIs
+## OpenWeatherMap API
 Threadline uses the [OpenWeatherMap](https://openweathermap.org/city/2643743) API for weather insights.
 
 This service provides real-time weather data used to filter and recommend appropriate outfits based on current conditions. The server calls the `https://api.openweathermap.org/data/2.5/weather` endpoint supplying an API key, latitude, longitude, and unit system as query parameters. The backend will then consume the JSON response and interpret it to classify weather conditions. In particular, temperatures are given in Fahrenheit which are then compared against ranges that map to different seasons like Summer or Winter. As for precipitation, the API response contains an id value for this condition. If the is in the range [200, 599], rain is predicted, and if it is in [600, 699] snow is predicted. The season and precipitation classifications are then used by the ranking stage of the algorithm to pull items from the database that are only appropriate for this weather. 
