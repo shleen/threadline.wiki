@@ -226,6 +226,23 @@ Returns up to 15 outfits that the user has most recently worn. If the user is us
 
 ## `POST /outfit/post/`
 
+**Description**
+Allows users to log what they are wearing for the day. They can optionally provide a picture of themselves wearing that outfit to share that with the community.
+
+**Request Parameters**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `username` | `string` | current user attempting to log outfit |
+| `clothing_ids` | `string[]` | list of ids that consists of the outfit | 
+| `image` | File | Image file to be shared with the community |
+
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | Missing/Invalid Parameter or Cloudflare Upload error |
+
+
 ## `GET /utilization/get/`
 **Description**
 
