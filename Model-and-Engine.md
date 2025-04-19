@@ -15,15 +15,12 @@ This module handles all user interactions and visual display, providing intuitiv
 - Recommendations: Custom collection/grid views for outfit displays
 - Community View: Social feed using UICollectionView with custom cells
 
-### Network Layer:
-This module manages all front and backend communication, handling API requests and file uploads.
-
 - URLSession for REST API calls
 
 ## Core Engine
 ### Analytics: Stephen
-### Recommendations:
-### Previous Outfits:
+### Recommendations: Stephen
+### Previous Outfits: Stephen
 ### Closet CRUD:
 ### Social Features:
 ### Logging Outfits:
@@ -33,6 +30,7 @@ This module manages all front and backend communication, handling API requests a
 ## Self-Hosted Server Instance
 
 ### Database (PostgreSQL):
+STEPHEN
 | Table | Description |
 | ----- | ----------- |
 | `core_users` | Records user ids and usernames |
@@ -42,6 +40,7 @@ This module manages all front and backend communication, handling API requests a
 | `core_tags` | Custom tags created by the user as additional metadata, associated with garments |
 
 ### File Storage (Cloudflare R2 Object Storeage):
+STEPHEN
 This module handles storing and retrieving all clothing images and related media files.
 - Image storage with directories
 
