@@ -127,6 +127,87 @@ $ curl https://<SERVER_DOMAIN>/closet/get?username=bob&type=TOP
 * [CIELAB to RGB Conversion Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/utils.py#L56-L85)
 
 ## `GET /recommendation/get/`
+**Description**
+Returns a list of recommended outfits for a user based on their location's weather conditions.
+
+**Request Parameters**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `username` | `string` | Current user requesting outfit recommendations |
+| `lat` | `float` | Latitude of the user's location |
+| `lon` | `float` | Longitude of the user's location |
+
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | Missing or invalid parameters |
+
+**JSON Response**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `outfits` | List of JSON objects | List of recommended outfits based on weather and user preferences |
+
+**Example Response**
+```json
+{
+    "outfits": [
+        {
+            "clothes": [
+                {
+                    "id": 0,
+                    "img": "alice_1877658930.png",
+                    "type": "TOP"
+                },
+                {
+                    "id": 1,
+                    "img": "alice_1291012510.png",
+                    "type": "BOTTOM"
+                },
+                {
+                    "id": 2,
+                    "img": "alice_1693409716.png",
+                    "type": "SHOES"
+                },
+                {
+                    "id": 3,
+                    "img": "alice_1693409716.png",
+                    "type": "TOP"
+                },
+                {
+                    "id": 4,
+                    "img": "alice_1693409716.png",
+                    "type": "OUTERWEAR"
+                }
+            ]
+        },
+        {
+            "clothes": [
+                {
+                    "id": 5,
+                    "img": "alice_1188692249.png",
+                    "type": "TOP"
+                },
+                {
+                    "id": 6,
+                    "img": "alice_1665866575.png",
+                    "type": "BOTTOM"
+                },
+                {
+                    "id": 7,
+                    "img": "alice_1629574246.png",
+                    "type": "SHOES"
+                }
+            ]
+        }
+    ]
+}
+```
+
+**Source Code**
+- [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L240-L267)
+- [Weather Retrieval Function](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/backend/apps/core/functions.py#L248-L317)
+- [Outfit Recommendation Logic](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/backend/apps/core/functions.py#L125-L167)
 
 ## `GET /outfits/get/`
 **Description**
