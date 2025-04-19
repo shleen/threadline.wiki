@@ -23,6 +23,7 @@ This module manages all front and backend communication, handling API requests a
 ## Core Engine
 ### Analytics: Stephen
 ### Recommendations:
+### Previous Outfits:
 ### Closet CRUD:
 ### Social Features:
 ### Logging Outfits:
