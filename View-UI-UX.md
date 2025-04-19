@@ -2,9 +2,8 @@
 
 
 # Full UI/UX Flow Diagram
-<img width="1531" alt="image" src="https://github.com/user-attachments/assets/b3ebdba7-1908-4ed0-82a1-19621b6a2ce9" />
+<img width="894" alt="Screenshot 2025-04-19 at 5 32 27 PM" src="https://github.com/user-attachments/assets/bd0edcaa-45fb-4a0e-b964-aa58d898a906" />
 
-### 🔗 [Figma mockup](https://www.figma.com/design/MDxcIBUxcPEopH2zMKaq0j/UIUX-Mockups?node-id=521-1695&t=pJoGrWCnyl5M2cAr-1)
 
 # UI/UX Design
 
