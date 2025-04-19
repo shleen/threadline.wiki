@@ -29,9 +29,11 @@ This module handles all user interactions and visual display, providing intuitiv
 
 
 ## Self-Hosted Server Instance
+Our Django Python backend is not hosted on a 3rd-party cloud platform, but instead on a server configured by one of our team members (Brian) using their own hardware.
 
 ### Database (PostgreSQL):
-STEPHEN
+Our Django API connects to and performs queries on a Postgres Database. We define the following tables for persistent data storage for our application:
+
 | Table | Description |
 | ----- | ----------- |
 | `core_users` | Records user ids and usernames |
@@ -40,14 +42,12 @@ STEPHEN
 | `core_outfititem` | Tracks the garment-outfit relation. That is, it records what garments were worn in what outfits |
 | `core_tags` | Custom tags created by the user as additional metadata, associated with garments |
 
-### File Storage (Cloudflare R2 Object Storeage):
-STEPHEN
-This module handles storing and retrieving all clothing images and related media files.
-- Image storage with directories
+### File Storage (Cloudflare R2 Object Storage):
+Image processing and retrieval is critical to Threadline. Therefore, we rely on Cloudflare's R2 Object Storage to host image files of user clothing. On file upload, the backend will perform image processing tasks like color detection and background removal and will then push the processed image to R2 for storage and record the file path in the database. On the frontend, the app will receive image information from the server in the form of a file path. It will use this path in combination with the domain for the R2 object storage to fetch the image directly from cloudflare.
+
 
 ## OpenWeatherMap APIs
-This service provides real-time weather data used to filter and recommend appropriate outfits based on current conditions.
-- OpenWeatherMap to be used in utility filtering
+This service provides real-time weather data used to filter and recommend appropriate outfits based on current conditions. The server calls the `https://api.openweathermap.org/data/2.5/weather` endpoint supplying an API key, latitude, longitude, and unit system as query parameters. The backend will then consume the JSON response and interpret it to classify weather conditions. In particular, temperatures are given in Fahrenheit which are then compared against ranges that map to different seasons like Summer or Winter. As for precipitation, the API response contains an id value for this condition. If the is in the range [200, 599], rain is predicted, and if it is in [600, 699] snow is predicted. The season and precipitation classifications are then used by the ranking stage of the algorithm to pull items from the database that are only appropriate for this weather. 
 
 
 
