@@ -12,10 +12,9 @@ The ranking stage also considers how recently a user has worn a garment and dedu
 Finally, after applying the time deductions, we add to the score a small randomization constant whose value is randomly generated between 0 and 0.05. The intent of this constant is two-fold: On app onset, the user may have loaded their wardrobe with clothes but has not worn anything yet. Therefore, the algorithm is unable to learn anything about the user's style preferences so it can do no better than a random shuffle for ranking which is what this constant accomplishes since the other components of the score will be 0. Secondly, if a subset of a type of garment have the same score, the randomization can sometimes shift which items are included in the "top five" such that on separate invocations of the recommend algorithm, it is possible that there are some different clothes recommended that still follow the user's style preference.
 
 
-
-
-
 ## Item Matching Stage (Outfit Formation)
 This is an MVP feature so documentation will be updated by the respective deadline. For the skeletal deadline the item matching stage simply pulls a top, bottom, and pair of shoes from the ranked items repeatedly without replacement util one of these garment types is empty. We ignore dresses and outerwear as the former requires a more complex item matching scheme and the latter involves layering, both of which we save for the MVP deadline.
 
 ## Outfit Layering Stage
+
+The layering stage builds upon the outfits generated in the item matching stage by adding additional garments to ensure the outfit is appropriate for the weather conditions. This stage considers the base weather, such as Winter, Spring, or Fall, to determine whether additional layers, like outerwear or extra tops, are necessary. The process begins by analyzing the base weather attribute of the first garment in the outfit, as all garments in the outfit are expected to share the same weather attribute. If the base weather indicates colder conditions, such as Winter, Spring, or Fall, the algorithm attempts to add a layerable top, such as a sweater or hoodie, from the ranked items. For Winter weather specifically, the algorithm ensures that an outerwear garment, such as a coat or jacket, is included in the outfit. This ensures that each outfit not only aligns with the user’s style preferences but also provides practicality for the current weather conditions. The layering logic is implemented in the `item_match` function, which handles the addition of layerable tops and outerwear.
