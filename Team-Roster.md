@@ -17,6 +17,7 @@
 ## Haoying (Brian) Cao
 Brian contributed mainly to the backend of the application. He was responsible for helping implement clothing item upload. He also helped to create the endpoint for image background removal and color extraction. He also helped setting up and maintaining the back end server and database for demonstration.
 ## James Choi
+James contributed mainly to the frontend of the application. He was responsible for creating the view of recent outfits in order of most recent on the frontend. He was also responsible for implementing the frontend of the generated recommended outfits based on the rankings within the database. He also implemented the frontend portion of color-tagging in the tagview.
 ## Ryan Amirthan Stephen
 Ryan contributed to both the frontend and backend of the application. He was responsible for creating the initial wardrobe view display on the frontend and the backend. He was also responsible for the initial frontend view and design of the user's clothing utilization stats. Additionally, Ryan worked on the color relationship part of the item matching algorithm.
 ## Stephen Barstys
