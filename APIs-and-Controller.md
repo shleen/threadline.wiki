@@ -662,6 +662,7 @@ Returns outfits from all users that have been logged with an outfit picture, in 
 **Request Parameters**
 | Parameter | Type | Description |
 | --------- | ---- | ----------- |
+| `username` | `string` | Current user's username. |
 | `cursor` | `string` | Optional. Cursor representing where the endpoint will begin returning outfits from. |
 | `page_size` | `int` | Optional. Maximum number of outfits that should be returned. Defaults to 10. |
 
@@ -669,7 +670,8 @@ Returns outfits from all users that have been logged with an outfit picture, in 
 | Code | Description |
 | ---- | ----------- |
 | `200 OK` | Success |
-| `400 Bad Request` | Bad cursor format provided |
+| `400 Bad Request` | Username not provided or bad cursor format provided |
+| `404 Not Found` | Username provided does not refer to an existing user |
 
 **JSON Response**
 | Key | Type | Description |
@@ -708,7 +710,8 @@ Returns outfits from all users that have been logged with an outfit picture, in 
             }
           ]
         }
-      ]
+      ],
+      "is_liked": true
     }
   ],
   "next_cursor": "2025-04-19T18:56:48.498237+00:00"
