@@ -655,7 +655,69 @@ None
 
 ## `GET /feed/get/`
 
-Our django backend (hosted on either AWS or GCP) exposes the following endpoints. Note: these are provisional and may change as development progresses.
+**Description**
+
+Returns outfits from all users that have been logged with an outfit picture, in reverse chronological order. Cursor-based pagination is implemented.
+
+**Request Parameters**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| `cursor` | `string` | Optional. Cursor representing where the endpoint will begin returning outfits from. |
+| `page_size` | `int` | Optional. Maximum number of outfits that should be returned. Defaults to 10. |
+
+**Response Codes**
+| Code | Description |
+| ---- | ----------- |
+| `200 OK` | Success |
+| `400 Bad Request` | Bad cursor format provided |
+
+**JSON Response**
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| `outfits` | Outfit[] | List of outfits items, sorted in reverse chronological order, with images. |
+| `next_cursor` | `string | null` | If not null, there are more feed items that can be retrieved. The value of `next_cursor` can be passed into the next call to this endpoint to begin retrieving the next page. |
+
+**Example Response**
+```json
+{
+  "outfits": [
+    {
+      "id": 16,
+      "img_filename": "outfit/bob_1745089026425.jpeg",
+      "date_worn": "2025-04-19T18:57:06.425184+00:00",
+      "username": "bob",
+      "clothing_items": [
+        {
+          "id": 12,
+          "type": "SHOES",
+          "subtype": "SNEAKERS",
+          "img_filename": "bob_1740687133645.png",
+          "color_lstar": 76.68889540018786,
+          "color_astar": 39.75402632707642,
+          "color_bstar": 93.68991375511732,
+          "fit": "LOOSE",
+          "layerable": true,
+          "precip": null,
+          "occasion": "FORMAL",
+          "weather": "SUMMER",
+          "created_at": "2025-02-27T20:12:14.153457+00:00",
+          "tags": [
+            {
+              "label": "brand",
+              "value": "brand_1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_cursor": "2025-04-19T18:56:48.498237+00:00"
+}
+```
+
+**Source Code**
+* [API Endpoint Controller](https://github.com/shleen/threadline/blob/855fbe1969a102c8a531092a0faf09a3cbfb86fe/backend/apps/core/views.py#L372-L466)
+
 
 ## 3rd Party Weather API
 
