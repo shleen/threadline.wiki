@@ -37,10 +37,13 @@ For a more detailed treatment of the recommendation algorithm, please consult it
 By calling an API endpoint, the backend will return to the user up to 15 of their most recently worn outfits with a timestamp for each. The outfits are sorted in reverse order by time (i.e, the most recently worn outfit comes first).
 
 ### Closet CRUD:
-The user can manage their wardrobe by uploading their clothes with additional metadata like fit, tags etc. view their clothes as well as delete them.
+The user can manage their wardrobe by uploading their clothes with additional metadata like fit, tags etc., view their clothes, and delete them.
 ### Social Features:
+TODO
 ### Logging Outfits:
+Users can log their outfit by selecting items in their wardrobe or choosing one of the recommended outfits on the home screen. By logging an outfit, the analytics component can then use that data to return the insights and statistics about the user's wear history. Moreover, it also allows the user to see their previous outfits. 
 ### Image Processing:
+TODO
 
 
 ## Self-Hosted Server Instance
