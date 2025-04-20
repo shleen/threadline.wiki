@@ -675,7 +675,7 @@ Returns outfits from all users that have been logged with an outfit picture, in 
 | Key | Type | Description |
 | --- | ---- | ----------- |
 | `outfits` | Outfit[] | List of outfits items, sorted in reverse chronological order, with images. |
-| `next_cursor` | `string | null` | If not null, there are more feed items that can be retrieved. The value of `next_cursor` can be passed into the next call to this endpoint to begin retrieving the next page. |
+| `next_cursor` | `string \| null` | If not null, there are more feed items that can be retrieved. The value of `next_cursor` can be passed into the next call to this endpoint to begin retrieving the next page. |
 
 **Example Response**
 ```json
@@ -724,17 +724,6 @@ Returns outfits from all users that have been logged with an outfit picture, in 
 **Description**
 Threadline makes use of the [OpenWeatherMap](https://openweathermap.org/city/2643743) API to obtain real-time weather data to inform filtering decisions made in the recommendation algorithm. Namely, weather data is used by recommendation algorithm to exclude garments that are inappropriate for exterior conditions.
 
-| Method | Endpoint            | Description                                        | Parameters                                             | Response                                               |
-|--------|---------------------|----------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
-| POST   | `/clothing/create`   | Create a clothing item                             | <pre>username: string,<br>type: string,<br>subtype?: string,<br>fit: string,<br>layerable?: boolean,<br>precip: string,<br>occasion: string,<br>winter: boolean,<br>image: File,<br>red: int,<br>red_secondary: int,<br>green: int,<br>green_secondary: int,<br>blue: int,<br>blue_secondary: int, <br>tags: { [key: string]: string }<br></pre> | |
-| GET    | `/closet/get`       | Fetch all clothing items in the user's closet      | <pre>username: string</pre> | <pre>items: {<br>  id: int,<br>  image: string,<br>  tags: { [key: string]: string },<br>  colors_primary: int[] (r,g,b),<br>  colors_secondary: int[] (r,g,b)<br>}[]</pre> |
-| GET    | `/recommendation/get`       | Generate an outfit recommendation from closet items| <pre>username: string,<br>lat: number,<br>lon: number</pre> | <pre>items: {<br>  image: string,<br>  tags: { [key: string]: string }<br>}[]<br></pre> |
-| GET    | `/utilization/get`  | Retrieve wardrobe utilization statistics           | <pre>username: string</pre> | <pre>statistics: {<br>  label: string,<br>  value: string<br>}[]</pre> |
-| GET    | `/community/get`    | List community outfit posts                        | | <pre>posts: {<br>  image: string,<br>  user: string,<br>  posted_on: date<br>}[]<br></pre> |
-| POST   | `/community/post`   | Post an outfit picture to the community feed       | <pre>username: string,<br>image: File</pre> | |
-| POST   | `/outfit/post`         | Log a user's daily outfit | <pre>username: string,<br>item_ids: string[]</pre> | |
-| GET    | `/outfits/get`         | Fetch all previous outfits that a user has worn. Sorted in reverse chronological order. | <pre>username: string</pre> | <pre>outfits: string[][]</pre>   |
-| POST    | `/image/process`        | Given an image of a clothing item uploaded by the user, return the same image with its background removed and the two most dominate color | <pre>username: string, image: image file</pre> | <pre>color: int[] (R,G,B) values<br>image_base64:string (image encoded with base64)</pre>   |
 
 
 
