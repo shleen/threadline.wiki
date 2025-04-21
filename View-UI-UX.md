@@ -15,16 +15,22 @@ The homepage also has a recommendation section, where outfit recommendations are
 
 Finally, the homepage also has a social feed, where users can look at their own outfit images as well as those from other users. This feature allows them to share with the community what they've been wearing, how outfits have turned out, and to see other users' outfits for inspiration.
 
+**NEED CODE LINKS**
+
 ## Upload and Tag Item Flow
 <img width="898" alt="Screenshot 2025-04-19 at 6 18 37 PM" src="https://github.com/user-attachments/assets/514195f0-b817-4cfb-9a4b-c579dfef8e48" />
 
 Users can upload clothing items easily by taking a photo or choosing one from their gallery. In doing so, the app automatically removes the image background on the backend. Users can make use of a combination of pre-determined and customizable tags for each piece of clothing. The Pre-determined tags include identification like "fit" and "subtype" are used for outfit recommendation. Customizable tags are additional meta data that can be used by the user for organization. After clicking the "done" button the garment will be added to the wardrobe.
+
+**NEED CODE LINKS**
 
 ## Log an Outfit
 
 <img width="678" alt="Screenshot 2025-04-16 at 2 59 33 PM" src="https://github.com/user-attachments/assets/f56d2963-84cd-435f-bcfb-f30064acebed" />
 
 The log outfit view empowers the user to manually choose an outfit from their wardrobe. The view presents the tile grid of garments from the wardrobe view and the user can select items to add to their wardrobe. Users can select as many items as they would like and selected items are confirmed by the checkmark icon on the tile. When finished, the "Done" button is pressed and the garments are sent to server to record the outfit in the database with a timestamp. The user can also choose to upload a photo of their "outfit of the day" (OOTD) instead of selecting the garments manually.
+
+**NEED CODE LINKS**
 
 ## Viewing previous outfits
 
