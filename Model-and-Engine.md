@@ -37,7 +37,9 @@ For a more detailed treatment of the recommendation algorithm, please consult it
 By calling an API endpoint, the backend will return to the user up to 15 of their most recently worn outfits with a timestamp for each. The outfits are sorted in reverse order by time (i.e, the most recently worn outfit comes first).
 
 ### Closet CRUD:
-The user can manage their wardrobe by uploading their clothes with additional metadata like fit, tags etc., view their clothes, and delete them. When storing clothing items, we use convert the RGB value extracted by ColorThief in image processing stage to CIELAB for better presentation of differences between different colors, and we would convert it back to RGB when presenting these colors to the client
+The user can manage their wardrobe by uploading their clothes with additional metadata like fit, tags etc., view their clothes, and delete them. When storing clothing items, we use convert the RGB value extracted by ColorThief in image processing stage to CIELAB for better presentation of differences between different colors, and we would convert it back to RGB when presenting these colors to the client.
+
+We also recommend users what clothing item to delete based on how often they have worn a particular piece of clothing in the past month.
 
 **Back End Source Code**
 * [Clothing Item Creation API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L17-L138)
@@ -45,6 +47,7 @@ The user can manage their wardrobe by uploading their clothes with additional me
 * [RGB to CIELAB Conversion Function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/utils.py#L21-L55)
 * [Get User closet API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L140-L182)
 * [CIELAB to RGB Conversion Function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/utils.py#L57-L86)
+* [Closet Declutter Recommendation](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L345-L355)
 * [Closet Declutter (Item Deletion) API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L357-L373)
 ### Social Features:
 TODO
