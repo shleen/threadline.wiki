@@ -63,6 +63,12 @@ For a more detailed treatment of the recommendation algorithm, please consult it
 ### Previous Outfits:
 By calling an API endpoint, the backend will return to the user up to 15 of their most recently worn outfits with a timestamp for each. The outfits are sorted in reverse order by time (i.e, the most recently worn outfit comes first).
 
+Backend Code
+* [SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L20-L35)
+* [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
+* [Python Data Manipulation](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L168-L190)
+* [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L269-L279)
+
 ### Closet CRUD:
 The user can manage their wardrobe by uploading their clothes with additional metadata like fit, tags etc., view their clothes, and delete them. When storing clothing items, we use convert the RGB value extracted by ColorThief in image processing stage to CIELAB for better presentation of differences between different colors, and we would convert it back to RGB when presenting these colors to the client.
 
