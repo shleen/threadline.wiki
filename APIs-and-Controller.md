@@ -394,12 +394,12 @@ Returns garment wearing statistics to the user. This includes the most reworn ga
 ```
 
 **Source Code**
-* [API Endpoint Controller](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/views.py#L276-L287)
-* [Compute Utilization Query Execution](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/functions.py#L187-L199)
-* [Compute Rewears Query Execution](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/functions.py#L201-L207)
-* [Query Execution Function](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L4-L18)
-* [Utilization SQL Query](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/queries.py#L38-L85)
-* [Rewears SQL Query](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/queries.py#L88-L136)
+* [SQL Query (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L38-L97)
+* [SQL Query (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L100-L148)
+* [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
+* [Python Data Manipulation (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L194-L206)
+* [Python Data Manipulation (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L208-L214)
+* [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L281-L292)
 
 
 ## `POST /image/process/`
