@@ -13,6 +13,7 @@
 
 # Contributions
 ## Andrew Yang
+Andrew contributed to frontend of the application. He implemented views for Recommendation selections, allowing users to confirm wearing a recommended outfit as well as the ability to swap out items and add and delete items. He was also responsible for implementing uploading item aside from the photo upload, including custom tags and selecting categories and ensuring the data types were compatible with backend API.
 ## Andrew James Wilks-Millard
 ## Haoying (Brian) Cao
 Brian contributed mainly to the backend of the application. He was responsible for helping implement clothing item upload. He also helped to create the endpoint for image background removal and color extraction. He also helped setting up and maintaining the back end server and database for demonstration.
