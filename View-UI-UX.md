@@ -96,8 +96,7 @@ Front End Code (Stephen):
 * [Fetching Declutter API Call (Modification of Ryan’s Analytics Frontend for API calling)]
 (https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L151-L180)
 
-* [Convert Counts to Text]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L141-L149)
+* [Convert Counts to Text](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L141-L149)
 
 * [Posting Declutter API Call (Adapted from existing parts of the project like LogOutfit and GenerateView which make post calls)]
 (https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L182-L218)
