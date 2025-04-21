@@ -725,7 +725,10 @@ Returns outfits from all users that have been logged with an outfit picture, in 
 ## 3rd Party Weather API
 
 **Description**
-Threadline makes use of the [OpenWeatherMap](https://openweathermap.org/city/2643743) API to obtain real-time weather data to inform filtering decisions made in the recommendation algorithm. Namely, weather data is used by recommendation algorithm to exclude garments that are inappropriate for exterior conditions.
+Threadline uses the [OpenWeatherMap](https://openweathermap.org/city/2643743) API for weather insights.
+
+This service provides real-time weather data used to filter and recommend appropriate outfits based on current conditions. The server calls the `https://api.openweathermap.org/data/2.5/weather` endpoint supplying an API key, latitude, longitude, and unit system as query parameters. The backend will then consume the JSON response and interpret it to classify weather conditions. In particular, temperatures are given in Fahrenheit which are then compared against ranges that map to different seasons like Summer or Winter. As for precipitation, the API response contains an id value for this condition. If the is in the range [200, 599], rain is predicted, and if it is in [600, 699] snow is predicted. The season and precipitation classifications are then used by the ranking stage of the algorithm to pull items from the database that are only appropriate for this weather. 
+
 
 
 
