@@ -86,8 +86,22 @@ We also recommend users what clothing item to delete based on how often they hav
 * [CIELAB to RGB Conversion Function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/utils.py#L57-L86)
 * [Closet Declutter Recommendation](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L345-L355)
 * [Closet Declutter (Item Deletion) API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L357-L373)
+
 ### Social Features:
-TODO
+When logging an outfit, users can choose to also upload an outfit picture of them wearing the items that they've selected. This is 'posting' onto the feed. Outfit posts will show up in the 'Recent Activity' feed at the bottom of the home page, where other users will be able to see the outfit image as well as the wardrobe items that were part of each outfit. Further, users are able to interact with the posts, by liking (or unliking posts).
+
+**Back End Source Code:**
+- [Outfit model change](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/models.py#L140)
+- [Save outfit image](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L211-L227)
+- [Controller to return the feed](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L375-L487)
+- [Controller to handle liking outfit posts](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L489-L506)
+- [Controller to handle unliking outfit posts](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L508-L527)
+
+**Front End Source Code:**
+- [Main feed component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L33-L67)
+- [Functions to query data from the backend](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L69-L113)
+- [Feed item component and like handler](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L128-L241)
+
 ### Logging Outfits:
 Users can log their outfit by selecting items in their wardrobe or choosing one of the recommended outfits on the home screen. By logging an outfit, the analytics component can then use that data to return the insights and statistics about the user's wear history. Moreover, it also allows the user to see their previous outfits. 
 
