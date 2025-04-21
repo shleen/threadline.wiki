@@ -1,6 +1,3 @@
-#ALL SECTIONS NEED CODE LINKS
-
-
 # Full UI/UX Flow Diagram
 <img width="894" alt="Screenshot 2025-04-19 at 5 32 27 PM" src="https://github.com/user-attachments/assets/bd0edcaa-45fb-4a0e-b964-aa58d898a906" />
 
@@ -63,4 +60,58 @@ The statistics or "analytics" view presents the user with data about their item 
 
 The declutter view presents the user with the garments in their wardrobe that have not been worn in more than a month. They are presented to the user, 3 at a time, where those who have been worn the least in this time frame are shown first. Garments that were added within the past month but never worn will not be recommended for decluttering in order to account for the situation where a user buys a new garment and immediately adds it to the app. Pressing one of the trash icons will remove the garment from the wardrobe. It will also display the next recommended item to declutter to the user. Pressing the "declutter all" button will remove all three items present from the wardrobe and present more recommendations if they are available. If there are no more recommendations to the declutter, the view will display a message indicating this.
 
+Code Links:
+Back End Code (Brian):
+
+Declutter Recommendation API Endpoint Controller:
+
+https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L342-L352
+
+Clothing Item Soft Delete API Endpoint Controller:
+
+https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L354-L370
+
+Back End Code (Stephen):
+
+SQL Query:
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L301-L341
+
+API Controller Endpoint:
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L345-L355
+
+Query Execution Call:
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L319-L323
+
+Query Execution Function:
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18
+
+Front End Code (Stephen):
+
+JSON Response Structs:
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L10-L19
+
+Declutter View:
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L21-L129
+
+Garment Deletion:
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L131-L139
+
+Fetching Declutter API Call (Modification of Ryan’s Analytics Frontend for API calling):
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L151-L180
+
+Convert Counts to Text:
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L141-L149
+
+Posting Declutter API Call (Adapted from existing parts of the project like LogOutfit and GenerateView which make post calls):
+
+https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L182-L218
 
