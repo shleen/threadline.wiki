@@ -733,6 +733,8 @@ Threadline uses the [OpenWeatherMap](https://openweathermap.org/city/2643743) AP
 
 This service provides real-time weather data used to filter and recommend appropriate outfits based on current conditions. The server calls the `https://api.openweathermap.org/data/2.5/weather` endpoint supplying an API key, latitude, longitude, and unit system as query parameters. The backend will then consume the JSON response and interpret it to classify weather conditions. In particular, temperatures are given in Fahrenheit which are then compared against ranges that map to different seasons like Summer or Winter. As for precipitation, the API response contains an id value for this condition. If the is in the range [200, 599], rain is predicted, and if it is in [600, 699] snow is predicted. The season and precipitation classifications are then used by the ranking stage of the algorithm to pull items from the database that are only appropriate for this weather. 
 
+[API Call and Response Handling](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L247-L316)
+
 
 
 
