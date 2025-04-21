@@ -86,7 +86,7 @@ The recommendation view has been refined due to usability testing results. For 5
 
 
 Front End Code (Andy):
-*[Display each clothing item with ability to delete or swap item](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L41C21-L86C26) 
+* [Display each clothing item with ability to delete or swap item](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L41C21-L86C26) 
 * [Add new item to outfit](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L88C25-L112C26)
 * [Confirm Item](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L88C25-L112C26)
 * [Helper Function Handlers](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L177C5-L251C2)
