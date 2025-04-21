@@ -42,12 +42,13 @@ The user can manage their wardrobe by uploading their clothes with additional me
 TODO
 ### Logging Outfits:
 Users can log their outfit by selecting items in their wardrobe or choosing one of the recommended outfits on the home screen. By logging an outfit, the analytics component can then use that data to return the insights and statistics about the user's wear history. Moreover, it also allows the user to see their previous outfits. 
+
 ### Image Processing:
-TODO
+After selecting an image or taking a photo of a clothing item, the image is sent and first have its background removed, giving the clothing item image a clean look. Then, its primary and secondary is extracted for color matching. The user also have the option to choose another image, and this process will repeat until the user settles for a satisfactory image and officially creates the clothing item.
 
 
 ## Self-Hosted Server Instance
-Our Django Python backend is not hosted on a 3rd-party cloud platform, but instead on a server configured by one of our team members (Brian) using their own hardware.
+Our Django Python backend is not hosted on a 3rd-party cloud platform, but instead on a server configured by one of our team members (Brian) using their own hardware. The server is accessed by the front end using ngrok API endpoints.
 
 ### Database (PostgreSQL):
 Our Django API connects to and performs queries on a Postgres Database. We define the following tables for persistent data storage for our application:
