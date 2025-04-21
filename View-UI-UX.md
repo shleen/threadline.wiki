@@ -85,7 +85,11 @@ When the recommendation produces a set of outfits for the user, it will display 
 The recommendation view has been refined due to usability testing results. For 5 tasks that involved this UI flow, only 2 tasks had a non-zero percent success rate and of those successfully completed, their success rates were 37.5% and 50%. This indicated to us that the recommendation flow prevent the app from delivering value. Namely, users struggled to generate a new recommended outfit when one was already presented so we added a shuffle icon with arrows to navigate between outfits. Additionally users struggled to customize a recommended outfit by either adding a new layer or replacing an item. To improve this aspect, the interchange/lines buttons were added for each garment to encompass the customization functionality leading to a cleaner and more intuitive design. This also removed several large buttons in the view by which users were confused.
 
 
-**NEED UPDATED FRONTEND LINKS AND REMAINING BACKEND LINKS**
+Front End Code (Andy):
+*[Display each clothing item with ability to delete or swap item](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L41C21-L86C26) 
+* [Add new item to outfit](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L88C25-L112C26)
+* [Confirm Item](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L88C25-L112C26)
+* [Helper Function Handlers](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L177C5-L251C2)
 
 Front End Code (James):
 * [Rotate through recommended outfits](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/GenerateView.swift#L209-L212)
