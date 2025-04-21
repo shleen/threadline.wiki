@@ -45,6 +45,7 @@ The user can manage their wardrobe by uploading their clothes with additional me
 * [RGB to CIELAB Conversion Function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/utils.py#L21-L55)
 * [Get User closet API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L140-L182)
 * [CIELAB to RGB Conversion Function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/utils.py#L57-L86)
+* [Closet Declutter (Item Deletion) API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L357-L373)
 ### Social Features:
 TODO
 ### Logging Outfits:
