@@ -40,6 +40,21 @@ When the recommendation produces a set of outfits for the user, it will display 
 
 The recommendation view has been refined due to usability testing results. For 5 tasks that involved this UI flow, only 2 tasks had a non-zero percent success rate and of those successfully completed, their success rates were 37.5% and 50%. This indicated to us that the recommendation flow prevent the app from delivering value. Namely, users struggled to generate a new recommended outfit when one was already presented so we added a shuffle icon with arrows to navigate between outfits. Additionally users struggled to customize a recommended outfit by either adding a new layer or replacing an item. To improve this aspect, the interchange/lines buttons were added for each garment to encompass the customization functionality leading to a cleaner and more intuitive design. This also removed several large buttons in the view by which users were confused.
 
+
+**NEED UPDATED FRONTEND LINKS AND REMAINING BACKEND LINKS**
+
+Backend (Stephen):
+* [Reranking Section of Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L177-L215)
+
+* [Ranking SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L151-L299)
+
+* [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
+
+* [Python Data Manipulation](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L48-L63)
+
+* [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L240-L267)
+
+
 ## Viewing all wardrobe items
 
 <img width="702" alt="Screenshot 2025-04-16 at 2 43 06 PM" src="https://github.com/user-attachments/assets/1e3fd9a5-1cd1-4a0c-9bbe-123fea9b8c43" />
@@ -47,6 +62,8 @@ The recommendation view has been refined due to usability testing results. For 5
 This view enables the user to view all garments in their entire wardrobe in one place by presenting the items as a scrollable grid of tiles. If a user taps a tile with an image of their clothing, a pop-up window will appear with more information about the particular garment including an enlarged image, custom tags, type, subtype, fit, and occasion. The garment can be removed from the wardrobe by tapping the trash button which will dismiss the pop-up, redirect the user to the wardrobe, and it can be seen that the item will was removed immediately. The user can also dismiss the pop-up by pressing "done".
 
 The wardrobe is accessible from only the home screen by pressing the "Browse your wardrobe button." This is to simply flow for accessing the wardrobe because we found that only 50% of test participants could access the wardrobe in 2 clicks or less.
+
+**NEED UPDATED FRONTEND AND BACKEND LINKS**
 
 ## Wardrobe analytics
 
