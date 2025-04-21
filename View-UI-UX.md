@@ -118,13 +118,20 @@ Backend code:
 
 The statistics or "analytics" view presents the user with data about their item wearing habits over the past month. As a circular progress bar, the user is shown what percentage of their entire wardrobe was worn over the past month. Beneath this stat, the app displays usage percentages on an individual clothing type basis. Specifically, of the types of clothing a user has in their wardrobe, it shows what percentage of that has been worn in the past month. Finally, the bottom of the view presents the most reworn items for each clothing type in the past month.
 
-**NEED UPDATED FRONTEND LINKS**
+Backend code:
 * [SQL Query (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L38-L97)
 * [SQL Query (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L100-L148)
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
 * [Python Data Manipulation (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L194-L206)
 * [Python Data Manipulation (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L208-L214)
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L281-L292)
+
+Frontend code:
+- [Parent component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L47-L69)
+- [Total utilization component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L87-L114)
+- [Type utilization component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L122-L151)
+- [Most reworn component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L153-L180)
+- [Getting utilization information from the backend](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L232-L265) 
 
 ## Decluttering Help
 
