@@ -20,8 +20,12 @@ Finally, the homepage also has a social feed, where users can look at their own 
 ## Upload and Tag Item Flow
 <img width="898" alt="Screenshot 2025-04-19 at 6 18 37 PM" src="https://github.com/user-attachments/assets/514195f0-b817-4cfb-9a4b-c579dfef8e48" />
 
-Users can upload clothing items easily by taking a photo or choosing one from their gallery. In doing so, the app automatically removes the image background on the backend. Users can make use of a combination of pre-determined and customizable tags for each piece of clothing. The Pre-determined tags include identification like "fit" and "subtype" are used for outfit recommendation. Customizable tags are additional meta data that can be used by the user for organization. After clicking the "done" button the garment will be added to the wardrobe.
+Users can upload clothing items easily by taking a photo or choosing one from their gallery. In doing so, the app automatically removes the image background on the backend. The app automatically identifies the primary and secondary colors of the item. Users can make use of a combination of pre-determined and customizable tags for each piece of clothing. The Pre-determined tags include identification like "fit" and "subtype" are used for outfit recommendation. Customizable tags are additional meta data that can be used by the user for organization. After clicking the "done" button the garment will be added to the wardrobe.
 
+
+Front End Code (James):
+* [Primary and Secondary Color Displays] (https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L90-L108)
+* [Fetching Image proccessing API, converting color values into local color to display] (https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L485-L546)
 **NEED CODE LINKS**
 
 ## Log an Outfit
