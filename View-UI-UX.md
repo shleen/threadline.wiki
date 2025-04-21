@@ -38,7 +38,9 @@ Front End Code (James):
 * [Primary and Secondary Color Displays](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L90-L108)
 * [Fetching Image processing API, converting color values into local color variable to display](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L485-L546)
 
-**NEED CODE LINKS**
+Backend code:
+- [Clothing & Tag models and types](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/models.py#L13-L136)
+- [Create clothing controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L17-L138)
 
 ## Log an Outfit
 
@@ -59,8 +61,6 @@ Backend code:
 <img width="268" alt="Screenshot 2025-04-16 at 4 02 34 PM" src="https://github.com/user-attachments/assets/154843ab-4a44-42d7-977b-94a2195a626d" />
 
 The previous outfits view empowers the user to learn and analyzer their style habits more qualitatively be examining what they have worn in the past. The view presents a scrollable list of up to 15 previously worn outfits. Each tile contains that was worn in that outfit and the timestamp of when it was worn. Outfits worn more recently appear closer to the top of the screen. If all garments do not fit on a tile, the user can scroll horizontally on it to reveal the remaining items in the outfit. Overall, this view is intended to be less quantitive than other components of the app like the item ranking phase in the recommendation algorithm or analytics view and seeks to provide the user with fast style inspiration.
-
-**NEED UPDATED FRONTEND LINKS**
 
 Front End Code (James):
 * [Recent Outfits Display](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/RecentView.swift#L28-L59)
