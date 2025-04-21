@@ -19,8 +19,7 @@ This module handles all user interactions and visual display, providing intuitiv
 
 - URLSession for REST API calls
 
-Declutter Frontend:
-Front End Code (Stephen):
+**Declutter Frontend**
 * [JSON Response Structs](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L10-L19)
 * [Declutter View](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L21-L129)
 * [Garment Deletion](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L131-L139)
@@ -36,8 +35,7 @@ The analytics component of the backend returns insightful statistics about cloth
 
 Beyond providing wardrobe statistics, the analytics component also provides declutter recommendations to a separate view on the frontend via a different endpoint than the utilization information (see API documentation for more detail). The declutter recommendations consist of suggesting that the user delete items that were last worn more than a month ago (or never worn at all) and orders them in ascending order by the number of times they have been worn. Note, this recommendation will not include items that were added to the wardrobe within the last month so the backend does not suggest that the user remove items they have just acquired and have not had time to wear.
 
-Analytics Backend:
-
+**Analytics Backend**
 * [SQL Query (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L38-L97)
 * [SQL Query (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L100-L148)
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
@@ -45,8 +43,7 @@ Analytics Backend:
 * [Python Data Manipulation (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L208-L214)
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L281-L292)
 
-Declutter Backend:
-
+**Declutter Backend**
 * [Declutter Recommendation API Endpoint Controller](https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L342-L352)
 * [Clothing Item Soft Delete API Endpoint Controller](https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L354-L370)
 * [SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L301-L341)
@@ -63,7 +60,7 @@ For a more detailed treatment of the recommendation algorithm, please consult it
 ### Previous Outfits:
 By calling an API endpoint, the backend will return to the user up to 15 of their most recently worn outfits with a timestamp for each. The outfits are sorted in reverse order by time (i.e, the most recently worn outfit comes first).
 
-Backend Code
+**Backend Code**
 * [SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L20-L35)
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
 * [Python Data Manipulation](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L168-L190)
