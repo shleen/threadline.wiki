@@ -120,7 +120,7 @@ Image processing and retrieval is critical to Threadline. Therefore, we rely on 
 
 
 ## OpenWeatherMap API
-Threadline uses the [OpenWeatherMap](https://openweathermap.org/city/2643743) API for weather insights.
+Threadline uses the [OpenWeatherMap](https://openweathermap.org/current#one) API for weather insights.
 
 For a more detailed treatment of this API call, please see the [API Documentation Section](https://github.com/shleen/threadline/wiki/APIs-and-Controller#3rd-party-weather-api)
 
