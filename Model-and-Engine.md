@@ -27,6 +27,34 @@ The analytics component of the backend returns insightful statistics about cloth
 
 Beyond providing wardrobe statistics, the analytics component also provides declutter recommendations to a separate view on the frontend via a different endpoint than the utilization information (see API documentation for more detail). The declutter recommendations consist of suggesting that the user delete items that were last worn more than a month ago (or never worn at all) and orders them in ascending order by the number of times they have been worn. Note, this recommendation will not include items that were added to the wardrobe within the last month so the backend does not suggest that the user remove items they have just acquired and have not had time to wear.
 
+Analytics Backend:
+
+* [SQL Query (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L38-L97)
+
+* [SQL Query (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L100-L148)
+
+* [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
+
+* [Python Data Manipulation (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L194-L206)
+
+* [Python Data Manipulation (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L208-L214)
+
+* [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L281-L292)
+
+Declutter Backend:
+
+* [Declutter Recommendation API Endpoint Controller](https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L342-L352)
+
+* [Clothing Item Soft Delete API Endpoint Controller](https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L354-L370)
+
+* [SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L301-L341)
+
+* [API Controller Endpoint](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L345-L355)
+
+* [Query Execution Call](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L319-L323)
+
+* [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
+
 ### Recommendations:
 
 The recommendation component of the backend relies on an algorithm pipeline with weather filtering, item ranking, outfit formation, and layering stages to suggest pre-formed outfits to the user. The weather filtering stage relies on the OpenWeatherMap API (see below) for forecast insights and outfit formation utilizes color data extracted from a clothing image using the ColorThief library.
