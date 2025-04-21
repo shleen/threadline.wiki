@@ -46,6 +46,19 @@ Users can log their outfit by selecting items in their wardrobe or choosing one 
 ### Image Processing:
 After selecting an image or taking a photo of a clothing item, the image is sent and first have its background removed, giving the clothing item image a clean look. Then, its primary and secondary is extracted for color matching. The user also have the option to choose another image, and this process will repeat until the user settles for a satisfactory image and officially creates the clothing item.
 
+**Back End Source Code:**
+* [Image process API Endpoint Controller (Color Extraction + Background Removal)](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L294-L338)
+* [Save image in temp directory helper function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/functions.py#L226-L235)
+* [Image Background Removal helper function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/functions.py#L238-L239
+)
+* [Color Palette Extraction helper function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/functions.py#L243-L245)
+* [Image Compression helper function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/functions.py#L217-L223)
+* Color integration to clothing item upload API Endpoint Controller
+    * [Part 1](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L72-L91)
+    * [Part 2](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L99-L104)
+
+* [Color integration to get closet API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L154-L179)
+* [RGB and CIELAB conversion functions](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/utils.py#L20-L86)
 
 ## Self-Hosted Server Instance
 Our Django Python backend is not hosted on a 3rd-party cloud platform, but instead on a server configured by one of our team members (Brian) using their own hardware. The server is accessed by the front end using ngrok API endpoints.
