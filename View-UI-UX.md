@@ -15,7 +15,18 @@ The homepage also has a recommendation section, where outfit recommendations are
 
 Finally, the homepage also has a social feed, where users can look at their own outfit images as well as those from other users. This feature allows them to share with the community what they've been wearing, how outfits have turned out, and to see other users' outfits for inspiration.
 
-**NEED CODE LINKS**
+Frontend code:
+- [Navbar](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/HomeView.swift#L28-L62)
+- [Parent home page component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/HomeView.swift#L74-L123)
+- [Pre-fetched recommended outfits component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/HomeView.swift#L166-L256)
+- [Feed - list view](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L44-L52)
+- [Feed - individual item](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L128-L221)
+
+Backend code:
+- [Fetch outfit recommendations controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L240-L267)
+- [Feed getter controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L375-L487)
+- [Feed like controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L489-L506)
+- [Feed unlike controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L508-L527)
 
 ## Upload and Tag Item Flow
 <img width="898" alt="Screenshot 2025-04-19 at 6 18 37 PM" src="https://github.com/user-attachments/assets/514195f0-b817-4cfb-9a4b-c579dfef8e48" />
