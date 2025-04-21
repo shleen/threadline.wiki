@@ -33,6 +33,11 @@ Backend code:
 
 Users can upload clothing items easily by taking a photo or choosing one from their gallery. In doing so, the app automatically removes the image background on the backend. The app automatically identifies the primary and secondary colors of the item. Users can make use of a combination of pre-determined and customizable tags for each piece of clothing. The Pre-determined tags include identification like "fit" and "subtype" are used for outfit recommendation. Customizable tags are additional meta data that can be used by the user for organization. After clicking the "done" button the garment will be added to the wardrobe.
 
+Front End Code (Andy):
+* [Choose Tags for Item]
+(https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/TagView.swift#L109C21-L280C1)
+* [Data manipulation and API interactions]
+(https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/TagView.swift#L281C5-L460C1)
 
 Front End Code (James):
 * [Primary and Secondary Color Displays](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L90-L108)
