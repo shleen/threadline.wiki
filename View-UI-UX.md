@@ -65,39 +65,29 @@ Back End Code (Brian):
 
 * [Declutter Recommendation API Endpoint Controller](https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L342-L352)
 
-* [Clothing Item Soft Delete API Endpoint Controller]
-(https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L354-L370)
+* [Clothing Item Soft Delete API Endpoint Controller](https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L354-L370)
 
 Back End Code (Stephen):
 
-* [SQL Query]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L301-L341)
+* [SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L301-L341)
 
-* [API Controller Endpoint]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L345-L355)
+* [API Controller Endpoint](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L345-L355)
 
-* [Query Execution Call]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L319-L323)
+* [Query Execution Call](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L319-L323)
 
-* [Query Execution Function]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
+* [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
 
 Front End Code (Stephen):
 
-* [JSON Response Structs]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L10-L19)
+* [JSON Response Structs](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L10-L19)
 
-* [Declutter View]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L21-L129)
+* [Declutter View](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L21-L129)
 
-* [Garment Deletion]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L131-L139)
+* [Garment Deletion](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L131-L139)
 
-* [Fetching Declutter API Call (Modification of Ryan’s Analytics Frontend for API calling)]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L151-L180)
+* [Fetching Declutter API Call (Modification of Ryan’s Analytics Frontend for API calling)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L151-L180)
 
 * [Convert Counts to Text](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L141-L149)
 
-* [Posting Declutter API Call (Adapted from existing parts of the project like LogOutfit and GenerateView which make post calls)]
-(https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L182-L218)
+* [Posting Declutter API Call (Adapted from existing parts of the project like LogOutfit and GenerateView which make post calls)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L182-L218)
 
