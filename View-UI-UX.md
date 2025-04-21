@@ -103,7 +103,14 @@ This view enables the user to view all garments in their entire wardrobe in one 
 
 The wardrobe is accessible from only the home screen by pressing the "Browse your wardrobe button." This is to simply flow for accessing the wardrobe because we found that only 50% of test participants could access the wardrobe in 2 clicks or less.
 
-**NEED UPDATED FRONTEND AND BACKEND LINKS**
+Frontend code:
+- [Main scrollable component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/WardrobeView.swift#L27-L50)
+- [Function to GET wardrobe info from backend](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/WardrobeView.swift#L64-L90)
+- [Individual item detailed view component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/WardrobeView.swift#L99-L171)
+
+Backend code:
+- [Get closet controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L140-L182)
+- ['Delete' item controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L357-L373)
 
 ## Wardrobe analytics
 
