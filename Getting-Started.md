@@ -99,4 +99,4 @@ Libraries:
 - [Rembg for image background removal](https://github.com/danielgatis/rembg)
 
 APIs:
-- [OpenWeatherMap API](https://openweathermap.org/city/2643743)
+- [OpenWeatherMap API](https://openweathermap.org/current#one)
