@@ -24,8 +24,9 @@ Users can upload clothing items easily by taking a photo or choosing one from th
 
 
 Front End Code (James):
-* [Primary and Secondary Color Displays] (https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L90-L108)
-* [Fetching Image proccessing API, converting color values into local color to display] (https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L485-L546)
+* [Primary and Secondary Color Displays](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L90-L108)
+* [Fetching Image processing API, converting color values into local color variable to display](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L485-L546)
+
 **NEED CODE LINKS**
 
 ## Log an Outfit
@@ -44,6 +45,11 @@ The previous outfits view empowers the user to learn and analyzer their style ha
 
 **NEED UPDATED FRONTEND LINKS**
 
+Front End Code (James):
+* [Recent Outfits Display](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/RecentView.swift#L28-L59)
+* [Fetching Recent Outfits API](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/RecentView.swift#L98-L115)
+* [Process and Load in images from API](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/RecentView.swift#L72-L96)
+
 Backend Code (Stephen) -
 * [SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L20-L35)
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
@@ -60,6 +66,9 @@ The recommendation view has been refined due to usability testing results. For 5
 
 
 **NEED UPDATED FRONTEND LINKS AND REMAINING BACKEND LINKS**
+
+Front End Code (James):
+* [Rotate through recommended outfits](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/GenerateView.swift#L209-L212)
 
 Backend (Stephen):
 * [Reranking Section of Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L177-L215)
