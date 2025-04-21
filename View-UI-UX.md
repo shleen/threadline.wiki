@@ -41,13 +41,9 @@ The previous outfits view empowers the user to learn and analyzer their style ha
 **NEED UPDATED FRONTEND LINKS**
 
 Backend Code (Stephen) -
-
 * [SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L20-L35)
-
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
-
 * [Python Data Manipulation](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L168-L190)
-
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L269-L279)
 
 ## Recommendation View
@@ -63,13 +59,9 @@ The recommendation view has been refined due to usability testing results. For 5
 
 Backend (Stephen):
 * [Reranking Section of Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L177-L215)
-
 * [Ranking SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L151-L299)
-
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
-
 * [Python Data Manipulation](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L48-L63)
-
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L240-L267)
 
 
@@ -90,17 +82,11 @@ The wardrobe is accessible from only the home screen by pressing the "Browse you
 The statistics or "analytics" view presents the user with data about their item wearing habits over the past month. As a circular progress bar, the user is shown what percentage of their entire wardrobe was worn over the past month. Beneath this stat, the app displays usage percentages on an individual clothing type basis. Specifically, of the types of clothing a user has in their wardrobe, it shows what percentage of that has been worn in the past month. Finally, the bottom of the view presents the most reworn items for each clothing type in the past month.
 
 **NEED UPDATED FRONTEND LINKS**
-
 * [SQL Query (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L38-L97)
-
 * [SQL Query (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L100-L148)
-
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
-
 * [Python Data Manipulation (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L194-L206)
-
 * [Python Data Manipulation (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L208-L214)
-
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L281-L292)
 
 ## Decluttering Help
