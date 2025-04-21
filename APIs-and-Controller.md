@@ -207,6 +207,10 @@ Returns a list of recommended outfits for a user based on their location's weath
 **Source Code**
 - [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L240-L267)
 - [Weather Retrieval Function](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/backend/apps/core/functions.py#L248-L317)
+- [Reranking Section of Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L177-L215)
+- [Ranking SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L151-L299)
+- [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
+- [Ranking Python Data Manipulation](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L48-L63)
 - [Outfit Recommendation Logic](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/backend/apps/core/functions.py#L125-L167)
 
 ## `GET /outfits/get/`
