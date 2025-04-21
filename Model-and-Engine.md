@@ -30,29 +30,19 @@ Beyond providing wardrobe statistics, the analytics component also provides decl
 Analytics Backend:
 
 * [SQL Query (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L38-L97)
-
 * [SQL Query (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L100-L148)
-
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
-
 * [Python Data Manipulation (Utilization)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L194-L206)
-
 * [Python Data Manipulation (Rewears)](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L208-L214)
-
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L281-L292)
 
 Declutter Backend:
 
 * [Declutter Recommendation API Endpoint Controller](https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L342-L352)
-
 * [Clothing Item Soft Delete API Endpoint Controller](https://github.com/shleen/threadline/blob/f3a5eac733d61f4b9d999e1149d8966246f8949f/backend/apps/core/views.py#L354-L370)
-
 * [SQL Query](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L301-L341)
-
 * [API Controller Endpoint](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L345-L355)
-
 * [Query Execution Call](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L319-L323)
-
 * [Query Execution Function](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/queries.py#L4-L18)
 
 ### Recommendations:
