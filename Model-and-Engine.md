@@ -120,7 +120,11 @@ Image processing and retrieval is critical to Threadline. Therefore, we rely on 
 
 
 ## OpenWeatherMap API
-Threadline uses the [OpenWeatherMap](https://openweathermap.org/current#one) API for weather insights.
+Threadline uses the `/weather` endpoint from the [OpenWeatherMap](https://openweathermap.org/current#one) API for current weather insights based on the user's location.
+
+The user's location (latitude and longitude) are retrieved on their device, which is passed via query parameter to the backend during any HTTP GET request to `/recommendation/get`, which will (1) check if we have weather data cached for that location within the last 6 hours, and if not, (2) makes a call to OpenWeatherMap's `/weather` endpoint to retrieve the current weather, and (3) caches it for future use.
+
+This information is then used as part of the context that goes into our outfit recommendation algorithm, so that we can recommend outfits that are suitable for the current weather.
 
 For a more detailed treatment of this API call, please see the [API Documentation Section](https://github.com/shleen/threadline/wiki/APIs-and-Controller#3rd-party-weather-api)
 
