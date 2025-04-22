@@ -14,7 +14,13 @@ Finally, after applying the time deductions, we add to the score a small randomi
 
 
 ## Item Matching Stage (Outfit Formation)
-This is an MVP feature so documentation will be updated by the respective deadline. For the skeletal deadline the item matching stage simply pulls a top, bottom, and pair of shoes from the ranked items repeatedly without replacement util one of these garment types is empty. We ignore dresses and outerwear as the former requires a more complex item matching scheme and the latter involves layering, both of which we save for the MVP deadline.
+The item ranking stage leaves us with an unordered set of clothes, with a maximum of 5 items of each [type](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/backend/apps/core/models.py#L14-L19) (e.g. TOP, SHOES, OUTERWEAR). In this stage, we algorithmically combine these items to form coherent, matching outfits.
+
+To do this, we iterate through the following process until we have created a maximum of 5 outfits.
+
+1. Randomly choose an _outfit type_. In this context, an _outfit type_ is a pre-defined "schema" of an outfit. It is defined by an "anchor" clothing type, and a list of "exclusion" clothing types. For example, one _outfit type_ includes a TOP and must exclude the DRESS type. Additional _outfit types_ can be easily created or modified without modifying the logic needed.
+2. An item of the anchor type is popped from the set of clothing output by the item ranking stage. This is the first item in the outfit.
+3. Then, all other clothing types (except exclusion types) are iterated over. For each clothing type
 
 ## Outfit Layering Stage
 
