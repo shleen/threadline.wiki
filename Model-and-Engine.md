@@ -132,6 +132,8 @@ Our Django API connects to and performs queries on a Postgres Database. We defin
 | `core_outfititem` | Tracks the garment-outfit relation. That is, it records what garments were worn in what outfits |
 | `core_tags` | Custom tags created by the user as additional metadata, associated with garments |
 
+[Django database setup for Postgres](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/backend/apps/core/models.py#L9-L154)
+
 ### File Storage (Cloudflare R2 Object Storage):
 Image processing and retrieval is critical to Threadline. Therefore, we rely on Cloudflare's R2 Object Storage to host image files of user clothing. On file upload, the backend will perform image processing tasks like color detection and background removal and will then push the processed image to R2 for storage and record the file path in the database. On the frontend, the app will receive image information from the server in the form of a file path. It will use this path in combination with the domain for the R2 object storage to fetch the image directly from cloudflare.
 
