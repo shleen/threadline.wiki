@@ -12,6 +12,10 @@
 ### UI:
 Once the user signs in, they can access most major features from the Home screen. Users can upload clothing items via camera or gallery, with background removal and color detection handled automatically. Items are then tagged using a mix of preset and custom fields and added to the wardrobe view grid. From there, users can log outfits by selecting garments and optionally uploading a photo (shared to the social feed). The recommendation view shows generated outfits based on weather and past wear, with options to shuffle, swap, or add items. The analytics view displays usage stats and wear frequency via charts, while the declutter view suggests rarely worn items for removal. Recent outfits are shown as a scrollable list, and the social feed view shows shared outfits with the option to like posts. Every view communicates to the backend via the API Layer.
 
+**Sign-In**
+- [Sign-In View](https://github.com/shleen/threadline/blob/dd81120dfc983756adb10588164459de7d4ca4c6/app/threadline/SetupView.swift#L29-L71)
+- [Username Validation](https://github.com/shleen/threadline/blob/dd81120dfc983756adb10588164459de7d4ca4c6/app/threadline/SetupView.swift#L17-L27)
+
 **Home Page**
 - [Navbar](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/HomeView.swift#L28-L62)
 - [Parent home page component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/HomeView.swift#L74-L123)
