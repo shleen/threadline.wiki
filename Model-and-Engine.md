@@ -64,6 +64,13 @@ For a more detailed treatment of the recommendation algorithm, please consult it
 * [Python Data Manipulation](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L48-L63)
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L240-L267)
 
+### Logging Outfits:
+Users can log their outfit by selecting items in their wardrobe or choosing one of the recommended outfits on the home screen. By logging an outfit, the analytics component can then use that data to return the insights and statistics about the user's wear history. Moreover, it also allows the user to see their previous outfits. 
+
+**Back End Source Code**
+* [Log Outfit API Endpoint Controller](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/backend/apps/core/views.py#L184-L238)
+
+
 ### Previous Outfits:
 By calling an API endpoint, the backend will return to the user up to 15 of their most recently worn outfits with a timestamp for each. The outfits are sorted in reverse order by time (i.e, the most recently worn outfit comes first).
 
@@ -100,11 +107,6 @@ When logging an outfit, users can choose to also upload an outfit picture of the
 - [Functions to query data from the backend](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L69-L113)
 - [Feed item component and like handler](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L128-L241)
 
-### Logging Outfits:
-Users can log their outfit by selecting items in their wardrobe or choosing one of the recommended outfits on the home screen. By logging an outfit, the analytics component can then use that data to return the insights and statistics about the user's wear history. Moreover, it also allows the user to see their previous outfits. 
-
-**Back End Source Code**
-* [Log Outfit API Endpoint Controller](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/backend/apps/core/views.py#L184-L238)
 
 ### Image Processing:
 After selecting an image or taking a photo of a clothing item, the image is sent and first have its background removed, giving the clothing item image a clean look. Then, its primary and secondary is extracted for color matching. The user also have the option to choose another image, and this process will repeat until the user settles for a satisfactory image and officially creates the clothing item.
