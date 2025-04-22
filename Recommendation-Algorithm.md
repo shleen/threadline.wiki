@@ -1,6 +1,7 @@
 # Recommendation Algorithm Specification
 
 ## Weather Filtering Stage
+Before the recommendation algorithm begins, we collect crucial weather data that is used as context during the item ranking and layering stages of the algorithm. Specifically, we get (1) the current temperature and (2) if it is currently raining or snowing at the user's current location. To do this, we use OpenWeatherMap's `/weather` endpoint. See [this section](https://github.com/shleen/threadline/wiki/Model-and-Engine#openweathermap-api) of the wiki for more information. This weather information is then used as an input to the next stage of the recommendation algorithm.
 
 ## Item Ranking Stage
 This phase of the algorithm utilizes insights from the weather filtering stage to pull climate-appropriate garments from the database and then rank each of these garments by computing a score based on its attributes. The garment scores are computed in isolation for each type of clothing (e.g. Tops are ranked separately from shoes and do not influence the scores of shoes). The type of clothing refers to a broad categorization of a garment which can be either a Top, Bottom, Dress, Outerwear, or Shoes. Up to the top 5 garments of each type are sent to the item matching stage. These items are also unioned with a garment of each type that corresponds to any present precipitation, allowing some garments to bypass scoring constraints if they are necessary for the weather (e.g., ensuring that if it is raining, a raincoat is used to form outfits regardless of its score.)
