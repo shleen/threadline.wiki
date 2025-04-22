@@ -44,6 +44,7 @@ Front End Code (James):
 Backend code:
 - [Clothing & Tag models and types](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/models.py#L13-L136)
 - [Create clothing controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L17-L138)
+- [Image Processing controller](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/backend/apps/core/views.py#L294-L338)
 
 ## Log an Outfit
 
