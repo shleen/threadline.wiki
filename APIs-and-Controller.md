@@ -1,6 +1,6 @@
 
 ***
-## `POST /clothing/create/`
+## `POST /clothing/create`
 **Description**
 
 Create clothing item with the tags in the back end database and upload picture of clothing to R2 bucket. This clothing item will then be available in the wardrobe view.
@@ -38,7 +38,7 @@ Create clothing item with the tags in the back end database and upload picture o
 * [User Retrieve or Create Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/functions.py#L20-L31)
 
 
-## `GET /closet/get/`
+## `GET /closet/get`
 **Description**
 
 Returns all clothing items a user has stored in digital closet. Can optionally filter by type.
@@ -126,7 +126,7 @@ $ curl https://<SERVER_DOMAIN>/closet/get?username=bob&type=TOP
 * [API Endpoint Controller](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/views.py#L140-L182)
 * [CIELAB to RGB Conversion Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/utils.py#L56-L85)
 
-## `GET /recommendation/get/`
+## `GET /recommendation/get`
 **Description**
 Returns a list of recommended outfits for a user based on their location's weather conditions.
 
@@ -213,7 +213,7 @@ Returns a list of recommended outfits for a user based on their location's weath
 - [Ranking Python Data Manipulation](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/functions.py#L48-L63)
 - [Outfit Recommendation Logic](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/backend/apps/core/functions.py#L125-L167)
 
-## `GET /outfits/get/`
+## `GET /outfits/get`
 **Description**
 
 Returns up to 15 outfits that the user has most recently worn. If the user is using the app daily, this will translate to what they wore in the past two weeks. However, if the user's usage is more sparse, we will still show them outfits regardless of wear times.
@@ -309,7 +309,7 @@ Returns up to 15 outfits that the user has most recently worn. If the user is us
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L269-L279)
 
 
-## `POST /outfit/post/`
+## `POST /outfit/post`
 
 **Description**
 Allows users to log what they are wearing for the day. They can optionally provide a picture of themselves wearing that outfit to share that with the community.
@@ -330,7 +330,7 @@ Allows users to log what they are wearing for the day. They can optionally provi
 **Source Code**
 * [API Endpoint Controller](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/backend/apps/core/views.py#L184-L238)
 
-## `GET /utilization/get/`
+## `GET /utilization/get`
 **Description**
 
 Returns garment wearing statistics to the user. This includes the most reworn garments for each type of clothing, the total percent utilization, and utilization of each type of their clothing all computed over the past month from present date.
@@ -402,7 +402,7 @@ Returns garment wearing statistics to the user. This includes the most reworn ga
 * [API Controller](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/backend/apps/core/views.py#L281-L292)
 
 
-## `POST /image/process/`
+## `POST /image/process`
 **Description**
 Takes a PNG image of a clothing item, returns its primary and secondary colors in RGB as well as the image with its background removed in the form of a base64 encoded string
 
@@ -439,7 +439,7 @@ Takes a PNG image of a clothing item, returns its primary and secondary colors i
 * [Color Palette Extraction Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/functions.py#L235-L237)
 * [Image Compression Function](https://github.com/shleen/threadline/blob/bbb91a5b495416fade3dd37fe1ae413a24b3f358/backend/apps/core/functions.py#L210-L213)
 
-## `GET /categories/get/`
+## `GET /categories/get`
 **Description**
 
 
@@ -559,7 +559,7 @@ None. Tags are global across all users.
 * [Database Fields For Categories](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/models.py#L13-L67)
 * [Globals Extracting Database Fields](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/models.py#L153-L170)
 
-## `GET /declutter/get/`
+## `GET /declutter/get`
 **Description**
 
 Returns a list of JSON objects recommending items in the wardrobe that should be removed. Recommendation returns items that meet the following criteria following criteria:
@@ -629,7 +629,7 @@ Items are ordered in ascending order by the number of times they have been worn,
 * [Query Execution Function](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L4-L18)
 * [SQL Query](https://github.com/shleen/threadline/blob/e183c7bc64ab9bd6a1163626075e04725c16889d/backend/apps/core/queries.py#L289-L329)
 
-## `POST /declutter/post/`
+## `POST /declutter/post`
 **Description**
 Receives a list of clothing ids to remove from the database. Deletion involves marking a garment as deleted instead of removing the record from the table.
 
@@ -657,7 +657,7 @@ None
 **Source Code**
 * [API Endpoint Controller](https://github.com/shleen/threadline/blob/39557bf1073c690b42c3adec0cf05a6982cf16f8/backend/apps/core/views.py#L349-L365)
 
-## `GET /feed/get/`
+## `GET /feed/get`
 
 **Description**
 
