@@ -84,8 +84,6 @@ We also recommend users what clothing item to delete based on how often they hav
 * [RGB to CIELAB Conversion Function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/utils.py#L21-L55)
 * [Get User closet API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L140-L182)
 * [CIELAB to RGB Conversion Function](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/utils.py#L57-L86)
-* [Closet Declutter Recommendation](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L345-L355)
-* [Closet Declutter (Item Deletion) API Endpoint Controller](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/backend/apps/core/views.py#L357-L373)
 
 ### Social Features:
 When logging an outfit, users can choose to also upload an outfit picture of them wearing the items that they've selected. This is 'posting' onto the feed. Outfit posts will show up in the 'Recent Activity' feed at the bottom of the home page, where other users will be able to see the outfit image as well as the wardrobe items that were part of each outfit. Further, users are able to interact with the posts, by liking (or unliking posts).
@@ -104,6 +102,9 @@ When logging an outfit, users can choose to also upload an outfit picture of the
 
 ### Logging Outfits:
 Users can log their outfit by selecting items in their wardrobe or choosing one of the recommended outfits on the home screen. By logging an outfit, the analytics component can then use that data to return the insights and statistics about the user's wear history. Moreover, it also allows the user to see their previous outfits. 
+
+**Back End Source Code**
+* [Log Outfit API Endpoint Controller](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/backend/apps/core/views.py#L184-L238)
 
 ### Image Processing:
 After selecting an image or taking a photo of a clothing item, the image is sent and first have its background removed, giving the clothing item image a clean look. Then, its primary and secondary is extracted for color matching. The user also have the option to choose another image, and this process will repeat until the user settles for a satisfactory image and officially creates the clothing item.
