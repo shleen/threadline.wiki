@@ -145,7 +145,7 @@ The user's location (latitude and longitude) are retrieved on their device, whic
 
 This information is then used as part of the context that goes into our outfit recommendation algorithm, so that we can recommend outfits that are suitable for the current weather.
 
-For a more detailed treatment of this API call, please see the [API Documentation Section](https://github.com/shleen/threadline/wiki/APIs-and-Controller#3rd-party-weather-api)
+For a more detailed treatment of this API call and example source code for it, please see the [API Documentation Section](https://github.com/shleen/threadline/wiki/APIs-and-Controller#3rd-party-weather-api)
 
 
 
