@@ -20,7 +20,9 @@ To do this, we iterate through the following process until we have created a max
 
 1. Randomly choose an _outfit type_. In this context, an _outfit type_ is a pre-defined "schema" of an outfit. It is defined by an "anchor" clothing type, and a list of "exclusion" clothing types. For example, one _outfit type_ includes a TOP and must exclude the DRESS type. Additional _outfit types_ can be easily created or modified without modifying the logic needed.
 2. An item of the anchor type is popped from the set of clothing output by the item ranking stage. This is the first item in the outfit.
-3. Then, all other clothing types (except exclusion types) are iterated over. For each clothing type
+3. From this anchor type, we find a set of "matching" colors. We do this by finding the complementary and analogous colors. We do this by representing the anchor clothing item's primary color in the HCL format. Then, we modify the H (hue) value by +180, +30, and -30 to get the matching colors. This is based on the color wheel and color theory, and using the HCL color format allows us to do this programmatic addition or subtraction to find the matching color.
+4. Then, all other clothing types (except exclusion types) are iterated over. For each clothing type, we find the item that is closest to one of the colors in the set of matching colors, by Euclidean distance. That best item is added to the outfit.
+5. This process is then repeated until we have 5 outfits or have run out of items to use from the item ranking output.
 
 ## Outfit Layering Stage
 
