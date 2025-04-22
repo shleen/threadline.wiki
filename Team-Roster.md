@@ -4,7 +4,7 @@
 | -------- | ------- |-----------
 | **Andrew Yang**| andyky@umich.edu   | Frontend, UI/UX         |
 | **James Choi**     |  jamchoi@umich.edu  | Frontend, UI/UX         |
-| **Andrew James Wilks-Millard**  | awilkmil@umich.edu | Backend, REST |      |
+| **Andrew Wilks-Millard**  | awilkmil@umich.edu | Backend, API |      |
 | **Haoying Cao**    |  chgokjin@umich.edu  | Backend, Cloud Storage, Server Admin |
 | **Ryan Amirthan Stephen**    |  ryanstep@umich.edu   |  Full Stack Development        |
 | **Stephen Barstys**    |  sbarstys@umich.edu    | Full Stack Development |
@@ -15,6 +15,7 @@
 ## Andrew Yang
 Andrew contributed to frontend of the application. He implemented views for Recommendation selections, allowing users to confirm wearing a recommended outfit as well as the ability to swap out items and add and delete items. He was also responsible for implementing uploading item aside from the photo upload, including custom tags and selecting categories and ensuring the data types were compatible with backend API.
 ## Andrew James Wilks-Millard
+Andrew contributed to the backend of the application, focusing on enhancing functionality and ensuring robust data handling. His work included implementing field validation and tag processing for clothing creation, developing the outfit logging feature and its corresponding endpoint, and improving the item matching algorithm by incorporating weather-based layering to generate contextually appropriate outfit recommendations.
 ## Haoying (Brian) Cao
 Brian contributed mainly to the backend of the application. He was responsible for helping implement clothing item upload. He also helped to create the endpoint for image background removal and color extraction. He also helped setting up and maintaining the back end server and database for demonstration.
 ## James Choi
