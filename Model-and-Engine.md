@@ -12,6 +12,48 @@
 ### UI:
 Once the user signs in, they can access most major features from the Home screen. Users can upload clothing items via camera or gallery, with background removal and color detection handled automatically. Items are then tagged using a mix of preset and custom fields and added to the wardrobe view grid. From there, users can log outfits by selecting garments and optionally uploading a photo (shared to the social feed). The recommendation view shows generated outfits based on weather and past wear, with options to shuffle, swap, or add items. The analytics view displays usage stats and wear frequency via charts, while the declutter view suggests rarely worn items for removal. Recent outfits are shown as a scrollable list, and the social feed view shows shared outfits with the option to like posts. Every view communicates to the backend via the API Layer.
 
+**Home Page**
+- [Navbar](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/HomeView.swift#L28-L62)
+- [Parent home page component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/HomeView.swift#L74-L123)
+- [Pre-fetched recommended outfits component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/HomeView.swift#L166-L256)
+- [Feed - list view](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L44-L52)
+- [Feed - individual item](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/FeedView.swift#L128-L221)
+
+**Upload and Tag Item**
+* [Choose Tags and Categories for Item](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/TagView.swift#L109C21-L280C1)
+* [Busines Logic and Data Manipulation](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/TagView.swift#L281C5-L460C1)
+* [Primary and Secondary Color Displays](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L90-L108)
+* [Fetching Image processing API, converting color values into local color variable to display](https://github.com/shleen/threadline/blob/c53fb893dc1c577b1700f186f586340d619f1c6a/app/threadline/TagView.swift#L485-L546)
+
+**Log an Outfit**
+- [Component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/LogOutfitView.swift#L74-L169)
+- [Function to make POST request to log outfit to backend](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/LogOutfitView.swift#L35-L69)
+
+**Viewing Previous Outfits**
+* [Recent Outfits Display](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/RecentView.swift#L28-L59)
+* [Fetching Recent Outfits API](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/RecentView.swift#L98-L115)
+* [Process and Load in images from API](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/RecentView.swift#L72-L96)
+
+**Recommendation View**
+* [Display each clothing item with ability to delete or swap item](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L41C21-L86C26) 
+* [Add new item to outfit](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L88C25-L112C26)
+* [Confirm Item](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L88C25-L112C26)
+* [Helper Function Handlers](https://github.com/shleen/threadline/blob/bbdeb1f92f97ae9e5e6c46c670cdda31f7b3da51/app/threadline/GenerateView.swift#L177C5-L251C2)
+* [Rotate through recommended outfits](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/GenerateView.swift#L209-L212)
+
+**Viewing all wardrobe items**
+- [Main scrollable component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/WardrobeView.swift#L27-L50)
+- [Function to GET wardrobe info from backend](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/WardrobeView.swift#L64-L90)
+- [Individual item detailed view component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/WardrobeView.swift#L99-L171)
+
+**Wardrobe analytics**
+- [Parent component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L47-L69)
+- [Total utilization component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L87-L114)
+- [Type utilization component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L122-L151)
+- [Most reworn component](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L153-L180)
+- [Getting utilization information from the backend](https://github.com/shleen/threadline/blob/8505149d98fd23b98fd7493b96fa6f2bd921a0de/app/threadline/AnalyticsView.swift#L232-L265) 
+
+
 **Declutter Frontend**
 * [JSON Response Structs](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L10-L19)
 * [Declutter View](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L21-L129)
