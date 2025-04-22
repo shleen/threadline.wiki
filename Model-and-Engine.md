@@ -8,16 +8,9 @@
 
 
 
-## Frontend: Ryan
+## Frontend:
 ### UI:
-This module handles all user interactions and visual display, providing intuitive interfaces for wardrobe management, analytics, recommendations, and social features. 
-
-- Swift UI Views for CRUD operations on clothing items MAKE WALL OF TEXT
-- Analytics View: SwiftUI Charts library for data visualization
-- Recommendations: Custom collection/grid views for outfit displays
-- Community View: Social feed using UICollectionView with custom cells
-
-- URLSession for REST API calls
+Once the user signs in, they can access most major features from the Home screen. Users can upload clothing items via camera or gallery, with background removal and color detection handled automatically. Items are then tagged using a mix of preset and custom fields and added to the wardrobe view grid. From there, users can log outfits by selecting garments and optionally uploading a photo (shared to the social feed). The recommendation view shows generated outfits based on weather and past wear, with options to shuffle, swap, or add items. The analytics view displays usage stats and wear frequency via charts, while the declutter view suggests rarely worn items for removal. Recent outfits are shown as a scrollable list, and the social feed view shows shared outfits with the option to like posts. Every view communicates to the backend via the API Layer.
 
 **Declutter Frontend**
 * [JSON Response Structs](https://github.com/shleen/threadline/blob/968e04f5d1cc34bfb5578c3f03a7f954e229379f/app/threadline/DeclutterView.swift#L10-L19)
